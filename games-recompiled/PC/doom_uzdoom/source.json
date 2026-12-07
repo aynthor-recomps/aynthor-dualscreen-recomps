@@ -1,0 +1,268 @@
+{
+ "source": [
+  {
+   "path": "source",
+   "project": "andreyvelsk/com.mobilerpgpack.phone",
+   "url": "https://github.com/andreyvelsk/com.mobilerpgpack.phone.git",
+   "commit": "b426c93675418ab6876f1ce8137cbb084cef0738"
+  },
+  {
+   "path": "source/third_party/sdl3",
+   "project": "sandstranger/SDL",
+   "url": "https://github.com/sandstranger/SDL.git",
+   "commit": "88e1e9dd86130358c49f72e8dcf1850e798271c6"
+  },
+  {
+   "path": "source/third_party/sse2neon",
+   "project": "DLTcollab/sse2neon",
+   "url": "https://github.com/DLTcollab/sse2neon.git",
+   "commit": "3b70b3727edc9a151c113814129258c3423a771c"
+  },
+  {
+   "path": "source/third_party/storage-chooser",
+   "project": "sandstranger/storage-chooser",
+   "url": "https://github.com/sandstranger/storage-chooser.git",
+   "commit": "a4b8bb3d36508b2bef20f14fa6f356cb7c5b1f88"
+  },
+  {
+   "path": "source/app/src/main/jni/UZDoom",
+   "project": "andreyvelsk/UZDoom",
+   "url": "https://github.com/andreyvelsk/UZDoom.git",
+   "commit": "f0aedfb1d4ef593bf9d0a2c12bec804d4f2f7b42"
+  },
+  {
+   "path": "source/third_party/bing_translator/src/main/java",
+   "project": "sandstranger/bing-translate-api-java",
+   "url": "https://github.com/sandstranger/bing-translate-api-java.git",
+   "commit": "8e5e706ba86f19d29507ebb2aee6f17952336550"
+  },
+  {
+   "path": "source/third_party/CTranslate2/src/main/jni/CTranslate2",
+   "project": "sandstranger/CTranslate2",
+   "url": "https://github.com/sandstranger/CTranslate2.git",
+   "commit": "4b0675d9c7852425a1e01f0b18f29ce890adb98f"
+  },
+  {
+   "path": "source/third_party/NG-GL4ES/src/main/jni/NG-GL4ES",
+   "project": "sandstranger/NG-GL4ES",
+   "url": "https://github.com/sandstranger/NG-GL4ES.git",
+   "commit": "be10214599b5eda48d927dabfa1e78550bfc8e3c"
+  },
+  {
+   "path": "source/third_party/bzip2/src/main/jni/bzip2",
+   "project": "gitlab.com/bzip2/bzip2",
+   "url": "https://gitlab.com/bzip2/bzip2.git",
+   "commit": "66c46b8c9436613fd81bc5d03f63a61933a4dcc3"
+  },
+  {
+   "path": "source/third_party/flac/src/main/jni/flac",
+   "project": "xiph/flac",
+   "url": "https://github.com/xiph/flac.git",
+   "commit": "b430c3a58b64b70642ab5c72c36084dd4083d165"
+  },
+  {
+   "path": "source/third_party/fluidsynth/src/main/jni/fluidsynth-android",
+   "project": "sandstranger/fluidsynth-android",
+   "url": "https://github.com/sandstranger/fluidsynth-android.git",
+   "commit": "ba835a61d4e258fca7cc98e0eb891251b1e4dcad"
+  },
+  {
+   "path": "source/third_party/freetype/src/main/jni/freetype",
+   "project": "freetype/freetype",
+   "url": "https://github.com/freetype/freetype.git",
+   "commit": "0a0221a1347e2f1e07c395263540026e9a0aa7c7"
+  },
+  {
+   "path": "source/third_party/legacy_gl4es/src/main/jni/gl4es",
+   "project": "sandstranger/gl4es",
+   "url": "https://github.com/sandstranger/gl4es.git",
+   "commit": "22345514dc11e9f8901b6c8b1ccf22c9a41700aa"
+  },
+  {
+   "path": "source/third_party/libjpegturbo/src/main/jni/libjpeg-turbo",
+   "project": "libjpeg-turbo/libjpeg-turbo",
+   "url": "https://github.com/libjpeg-turbo/libjpeg-turbo.git",
+   "commit": "e1dbfa7be7b7e54922020051dc77781e92739700"
+  },
+  {
+   "path": "source/third_party/libmp3lame/src/main/jni/libmp3lame-android",
+   "project": "sandstranger/libmp3lame-android",
+   "url": "https://github.com/sandstranger/libmp3lame-android.git",
+   "commit": "0346d71be5b6f39b8e3232b5a153ff8544572487"
+  },
+  {
+   "path": "source/third_party/libpng/src/main/jni/libpng",
+   "project": "pnggroup/libpng",
+   "url": "https://github.com/pnggroup/libpng.git",
+   "commit": "c3e304954a9cfd154bc0dfbfea2b01cd61d6546d"
+  },
+  {
+   "path": "source/third_party/libsndfile/src/main/jni/libsndfile",
+   "project": "sandstranger/libsndfile",
+   "url": "https://github.com/sandstranger/libsndfile.git",
+   "commit": "815f0dfb32180849595801ce21adb6dcc2cae8fb"
+  },
+  {
+   "path": "source/third_party/libvorbis/src/main/jni/libvorbis-android",
+   "project": "gitlab.xiph.org/xiph/vorbis",
+   "url": "https://gitlab.xiph.org/xiph/vorbis.git",
+   "commit": "68a7fc2246e734f1a311b06083fc1249551c4412"
+  },
+  {
+   "path": "source/third_party/mpg123/src/main/jni/MPG123-Android",
+   "project": "sandstranger/MPG123-Android",
+   "url": "https://github.com/sandstranger/MPG123-Android.git",
+   "commit": "0ac7b1c234010fe8ab97bf78b80759167da2f249"
+  },
+  {
+   "path": "source/third_party/oboe/src/main/jni/oboe",
+   "project": "google/oboe",
+   "url": "https://github.com/google/oboe.git",
+   "commit": "afffcce075074b61544dcc9336c441c183b781f1"
+  },
+  {
+   "path": "source/third_party/ogg/src/main/jni/ogg",
+   "project": "gitlab.xiph.org/xiph/ogg",
+   "url": "https://gitlab.xiph.org/xiph/ogg.git",
+   "commit": "06a5e0262cdc28aa4ae6797627a783b5010440f0"
+  },
+  {
+   "path": "source/third_party/openal/src/main/jni/openal",
+   "project": "kcat/openal-soft",
+   "url": "https://github.com/kcat/openal-soft.git",
+   "commit": "83ea7236c6f23fc98e2b62eb9c5b3abfd4b2be86"
+  },
+  {
+   "path": "source/third_party/opus/src/main/jni/opus",
+   "project": "xiph/opus",
+   "url": "https://github.com/xiph/opus.git",
+   "commit": "f8f99516092f4311a9b0784f190ff982df8eb2e6"
+  },
+  {
+   "path": "source/third_party/sdl2-compat/src/main/jni/sdl2-compat",
+   "project": "sandstranger/sdl2-compat",
+   "url": "https://github.com/sandstranger/sdl2-compat.git",
+   "commit": "2bc7dc7f8c045c84f97c7a093fa9de333ff779ef"
+  },
+  {
+   "path": "source/third_party/sentencepiece/src/main/jni/sentencepiece",
+   "project": "google/sentencepiece",
+   "url": "https://github.com/google/sentencepiece.git",
+   "commit": "b3235ab5b40c6e6416ca3dbe91550c3fbb830baa"
+  },
+  {
+   "path": "source/third_party/zmusic/src/main/jni/ZMusic",
+   "project": "sandstranger/ZMusic",
+   "url": "https://github.com/sandstranger/ZMusic.git",
+   "commit": "d712987b512718e8e2f3a7be2c90831de3cdf188"
+  },
+  {
+   "path": "source/third_party/CTranslate2/src/main/jni/CTranslate2/third_party/cpu_features",
+   "project": "google/cpu_features",
+   "url": "https://github.com/google/cpu_features.git",
+   "commit": "8a494eb1e158ec2050e5f699a504fbc9b896a43b"
+  },
+  {
+   "path": "source/third_party/CTranslate2/src/main/jni/CTranslate2/third_party/cutlass",
+   "project": "NVIDIA/cutlass",
+   "url": "https://github.com/NVIDIA/cutlass.git",
+   "commit": "bbe579a9e3beb6ea6626d9227ec32d0dae119a49"
+  },
+  {
+   "path": "source/third_party/CTranslate2/src/main/jni/CTranslate2/third_party/cxxopts",
+   "project": "jarro2783/cxxopts",
+   "url": "https://github.com/jarro2783/cxxopts.git",
+   "commit": "c74846a891b3cc3bfa992d588b1295f528d43039"
+  },
+  {
+   "path": "source/third_party/CTranslate2/src/main/jni/CTranslate2/third_party/ruy",
+   "project": "google/ruy",
+   "url": "https://github.com/google/ruy.git",
+   "commit": "363f252289fb7a1fba1703d99196524698cb884d"
+  },
+  {
+   "path": "source/third_party/CTranslate2/src/main/jni/CTranslate2/third_party/spdlog",
+   "project": "gabime/spdlog",
+   "url": "https://github.com/gabime/spdlog.git",
+   "commit": "76fb40d95455f249bd70824ecfcae7a8f0930fa3"
+  },
+  {
+   "path": "source/third_party/CTranslate2/src/main/jni/CTranslate2/third_party/thrust",
+   "project": "NVIDIA/thrust",
+   "url": "https://github.com/NVIDIA/thrust.git",
+   "commit": "d997cd37a95b0fa2f1a0cd4697fd1188a842fbc8"
+  },
+  {
+   "path": "source/third_party/NG-GL4ES/src/main/jni/NG-GL4ES/3rdparty/SPIRV-Cross",
+   "project": "KhronosGroup/SPIRV-Cross",
+   "url": "https://github.com/KhronosGroup/SPIRV-Cross.git",
+   "commit": "39e6a39cf36bce6b8901b2cd765476f2d96d6157"
+  },
+  {
+   "path": "source/third_party/NG-GL4ES/src/main/jni/NG-GL4ES/3rdparty/SPIRV-Tools",
+   "project": "sandstranger/SPIRV-Tools",
+   "url": "https://github.com/sandstranger/SPIRV-Tools.git",
+   "commit": "62cb5f6973783f891de9e6d14523caab0625f658"
+  },
+  {
+   "path": "source/third_party/NG-GL4ES/src/main/jni/NG-GL4ES/3rdparty/glslang",
+   "project": "KhronosGroup/glslang",
+   "url": "https://github.com/KhronosGroup/glslang.git",
+   "commit": "605c7f67fb470aecf6ee7d5a660c765e11065a9e"
+  },
+  {
+   "path": "source/third_party/fluidsynth/src/main/jni/fluidsynth-android/test/manual",
+   "project": "FluidSynth/testdata",
+   "url": "https://github.com/FluidSynth/testdata.git",
+   "commit": "1c17a7ad072b2545ce944653afc88d6d3a3f044d"
+  },
+  {
+   "path": "source/third_party/freetype/src/main/jni/freetype/subprojects/dlg",
+   "project": "nyorain/dlg",
+   "url": "https://github.com/nyorain/dlg.git",
+   "commit": "395ccad2c1e0daae535c4d20bb0a3f2424648e17"
+  },
+  {
+   "path": "source/third_party/bzip2/src/main/jni/bzip2/tests/input/bzip2-testfiles",
+   "project": "gitlab.com/bzip2/bzip2-testfiles",
+   "url": "https://gitlab.com/bzip2/bzip2-testfiles.git",
+   "commit": "35405e1f88802c5c0169c8a61a2ca2881897eecc"
+  },
+  {
+   "path": "source/third_party/fluidsynth/src/main/jni/fluidsynth-android/test/manual/SoundFont-Spec-Test",
+   "project": "mrbumpy409/SoundFont-Spec-Test",
+   "url": "https://github.com/mrbumpy409/SoundFont-Spec-Test",
+   "commit": "0af09848d4d4f154da9ae4dc757e743f6bdd9fec"
+  },
+  {
+   "path": "source/third_party/CTranslate2/src/main/jni/CTranslate2/third_party/ruy/third_party/cpuinfo",
+   "project": "pytorch/cpuinfo",
+   "url": "https://github.com/pytorch/cpuinfo",
+   "commit": "082deffc80ce517f81dc2f3aebe6ba671fcd09c9"
+  },
+  {
+   "path": "source/third_party/CTranslate2/src/main/jni/CTranslate2/third_party/thrust/dependencies/cub",
+   "project": "NVIDIA/cub",
+   "url": "https://github.com/NVIDIA/cub.git",
+   "commit": "ed040d585c3237d706973d7ad290bfee40958270"
+  },
+  {
+   "path": "source/third_party/NG-GL4ES/src/main/jni/NG-GL4ES/3rdparty/SPIRV-Tools/external/spirv-headers",
+   "project": "KhronosGroup/SPIRV-Headers",
+   "url": "https://github.com/KhronosGroup/SPIRV-Headers.git",
+   "commit": "aaffbc59b41bf8faea671b0d1c6b34a584c45171"
+  },
+  {
+   "path": "source/third_party/fluidsynth/src/main/jni/fluidsynth-android/test/manual/sf2/ANMP-data",
+   "project": "derselbst/ANMP-data",
+   "url": "https://github.com/derselbst/ANMP-data",
+   "commit": "28c09fec0f7affdb6c5c7a63e0525502b130541d"
+  },
+  {
+   "path": "source/third_party/fluidsynth/src/main/jni/fluidsynth-android/test/manual/sf2/GeneralUser-GS",
+   "project": "mrbumpy409/GeneralUser-GS",
+   "url": "https://github.com/mrbumpy409/GeneralUser-GS",
+   "commit": "d0fc360abafa736f11a1fa18c721f65bfc3a6991"
+  }
+ ]
+}

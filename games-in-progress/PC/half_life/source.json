@@ -1,0 +1,130 @@
+{
+ "source": [
+  {
+   "path": "source",
+   "project": "harmssi/thor-halflife",
+   "url": "https://github.com/harmssi/thor-halflife.git",
+   "commit": "ccec7e5a8eb87cd50ff6ad293d798d0e923e25e5"
+  },
+  {
+   "path": "source/3rdparty/MultiEmulator",
+   "project": "FWGS/MultiEmulator",
+   "url": "https://github.com/FWGS/MultiEmulator",
+   "commit": "e369abc23c49310b0f5e58f12fef6f46563b0d21"
+  },
+  {
+   "path": "source/3rdparty/freevgui",
+   "project": "FWGS/freevgui",
+   "url": "https://github.com/FWGS/freevgui",
+   "commit": "410c35cd7ed4271ebc0b49ddb5351a248447c319"
+  },
+  {
+   "path": "source/3rdparty/gl-wes-v2",
+   "project": "FWGS/gl-wes-v2",
+   "url": "https://github.com/FWGS/gl-wes-v2",
+   "commit": "5af92b047f3ba5c8a54a3e0b88442c01feb45e1c"
+  },
+  {
+   "path": "source/3rdparty/library_suffix",
+   "project": "FWGS/library-suffix",
+   "url": "https://github.com/FWGS/library-suffix.git",
+   "commit": "0d4aec027312308d60de0f8eb087a68ce09623d6"
+  },
+  {
+   "path": "source/3rdparty/maintui",
+   "project": "FWGS/xash3d-maintui",
+   "url": "https://github.com/FWGS/xash3d-maintui.git",
+   "commit": "81b51637dfea2ee16f96aa2fabb7d5e5e2b8d3ee"
+  },
+  {
+   "path": "source/3rdparty/mainui",
+   "project": "FWGS/mainui_cpp",
+   "url": "https://github.com/FWGS/mainui_cpp",
+   "commit": "8981066ab977758653751e54e9083f289c0c3503"
+  },
+  {
+   "path": "source/3rdparty/nanogl",
+   "project": "FWGS/nanogl",
+   "url": "https://github.com/FWGS/nanogl",
+   "commit": "cf7ccf7173a7b616d29096380c2df2b0f1a0db3c"
+  },
+  {
+   "path": "source/3rdparty/bzip2/bzip2",
+   "project": "gitlab.com/bzip2/bzip2",
+   "url": "https://gitlab.com/bzip2/bzip2",
+   "commit": "66c46b8c9436613fd81bc5d03f63a61933a4dcc3"
+  },
+  {
+   "path": "source/3rdparty/extras/xash-extras",
+   "project": "FWGS/xash-extras",
+   "url": "https://github.com/FWGS/xash-extras",
+   "commit": "12190635bb007566cd587a75e31e9e7cdf0574cb"
+  },
+  {
+   "path": "source/3rdparty/gl4es/gl4es",
+   "project": "ptitSeb/gl4es",
+   "url": "https://github.com/ptitSeb/gl4es",
+   "commit": "a025615bc79ac43ec911dced8fe5b8eb45a0b72d"
+  },
+  {
+   "path": "source/3rdparty/glslang/glslang",
+   "project": "KhronosGroup/glslang",
+   "url": "https://github.com/KhronosGroup/glslang",
+   "commit": "37b5bd7264c2c4acfa6f11826c29a16ab6a2a699"
+  },
+  {
+   "path": "source/3rdparty/libbacktrace/libbacktrace",
+   "project": "ianlancetaylor/libbacktrace",
+   "url": "https://github.com/ianlancetaylor/libbacktrace",
+   "commit": "0b9b49cf4a2c9229fc052d6716e1528b2f23e91a"
+  },
+  {
+   "path": "source/3rdparty/libogg/libogg",
+   "project": "xiph/ogg",
+   "url": "https://github.com/xiph/ogg.git",
+   "commit": "7cf42ea17aef7bc1b7b21af70724840a96c2e7d0"
+  },
+  {
+   "path": "source/3rdparty/mainui/miniutl",
+   "project": "FWGS/miniutl",
+   "url": "https://github.com/FWGS/miniutl",
+   "commit": "048a416f4c54c501dfd728fd792bfdc9f2883f51"
+  },
+  {
+   "path": "source/3rdparty/mbedtls/mbedtls",
+   "project": "FWGS/mbedtls-releases",
+   "url": "https://github.com/FWGS/mbedtls-releases.git",
+   "commit": "7238fc3a891a76e186da119e0c21e310c35f83e9"
+  },
+  {
+   "path": "source/3rdparty/mpg123/mpg123",
+   "project": "libsdl-org/mpg123",
+   "url": "https://github.com/libsdl-org/mpg123",
+   "commit": "20c59b07437ea6908a5b7bcb9dc43cb2833c0dcd"
+  },
+  {
+   "path": "source/3rdparty/opus/opus",
+   "project": "xiph/opus",
+   "url": "https://github.com/xiph/opus",
+   "commit": "82ac57d9f1aaf575800cf17373348e45b7ce6c0d"
+  },
+  {
+   "path": "source/3rdparty/opusfile/opusfile",
+   "project": "xiph/opusfile",
+   "url": "https://github.com/xiph/opusfile.git",
+   "commit": "3ecc22aa0a4430f61c2403d57370a089536d197a"
+  },
+  {
+   "path": "source/3rdparty/vorbis/vorbis-src",
+   "project": "xiph/vorbis",
+   "url": "https://github.com/xiph/vorbis.git",
+   "commit": "bb4047de4c05712bf1fd49b9584c360b8e4e0adf"
+  },
+  {
+   "path": "source/3rdparty/bzip2/bzip2/tests/input/bzip2-testfiles",
+   "project": "gitlab.com/bzip2/bzip2-testfiles",
+   "url": "https://gitlab.com/bzip2/bzip2-testfiles.git",
+   "commit": "35405e1f88802c5c0169c8a61a2ca2881897eecc"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "source": [
+  {
+   "path": "source",
+   "project": "fancypantalons/Amphitere",
+   "url": "https://github.com/fancypantalons/Amphitere.git",
+   "commit": "4cd10c56a9f2f031f1b8993caaf055c140df3b44"
+  },
+  {
+   "path": "source/submodules/lua",
+   "project": "lua/lua",
+   "url": "https://github.com/lua/lua.git",
+   "commit": "6e22fedb74cf0c9b6656e9fce8b7331db847c605"
+  },
+  {
+   "path": "source/sys/android/forkfront",
+   "project": "fancypantalons/ForkFront-Android-NG",
+   "url": "https://github.com/fancypantalons/ForkFront-Android-NG.git",
+   "commit": "b99394628192674e16349079a8aeed20dfcc44d4"
+  }
+ ]
+}

@@ -1,0 +1,1747 @@
+{
+ "checked": "2026-12-07",
+ "consoles": {
+  "GB": "Game Boy",
+  "GBC": "Game Boy Color",
+  "GBA": "Game Boy Advance",
+  "DS": "Nintendo DS",
+  "NES": "NES",
+  "SNES": "Super Nintendo",
+  "N64": "Nintendo 64",
+  "GCN": "GameCube",
+  "WII": "Wii",
+  "WIIU": "Wii U",
+  "SWITCH": "Nintendo Switch",
+  "PS1": "PlayStation",
+  "PS2": "PlayStation 2",
+  "PS3": "PlayStation 3",
+  "PS4": "PlayStation 4",
+  "PSP": "PSP",
+  "XBOX": "Xbox",
+  "X360": "Xbox 360",
+  "PC": "PC",
+  "ANDROID": "Android"
+ },
+ "offline": [
+  "Retro-Recomp/N.O.V.A.-HD-Reborn"
+ ],
+ "games": [
+  {
+   "status": "ready",
+   "console": "PC",
+   "folder": "final_fantasy_vii",
+   "name": "Final Fantasy VII",
+   "repo": "bhuiyah/ff7-recomp-android",
+   "bottom": "Party, location, enemy HP, world map and shortcuts",
+   "note": "The 120 FPS mode is experimental",
+   "bottom_pt": "Party, local, HP inimigo, mapa-múndi e atalhos",
+   "note_pt": "O modo 120 FPS é experimental",
+   "release": "v2.0.22",
+   "mb": 100
+  },
+  {
+   "status": "ready",
+   "console": "PC",
+   "folder": "final_fantasy_ix",
+   "name": "Final Fantasy IX",
+   "repo": "bhuiyah/ff9-recomp-android",
+   "bottom": "Party, location, enemy HP, world map and shortcuts",
+   "note": "thor-ffix is the older alternative and needs Proton/DroidDeck",
+   "bottom_pt": "Party, local, HP inimigo, mapa-múndi e atalhos",
+   "note_pt": "O thor-ffix é a alternativa antiga, que depende de Proton/DroidDeck",
+   "release": "v1.0.10",
+   "mb": 47
+  },
+  {
+   "status": "ready",
+   "console": "X360",
+   "folder": "lightning_returns_final_fantasy_xiii",
+   "name": "Lightning Returns: Final Fantasy XIII",
+   "repo": "Lazaer-YZY/ff13-lr-recomp",
+   "bottom": "Active schema, ATB, enemy HP and weaknesses, area map",
+   "note": "The Thor is the author's development device",
+   "bottom_pt": "Schema ativo, ATB, HP e fraquezas do inimigo, mapa da área",
+   "note_pt": "O Thor é o aparelho de desenvolvimento do autor",
+   "release": "v1.2.6",
+   "mb": 67
+  },
+  {
+   "status": "ready",
+   "console": "PC",
+   "folder": "hollow_knight",
+   "name": "Hollow Knight",
+   "repo": "igawa6/dualsouls",
+   "bottom": "HUD, map, inventory, charms and dialogue",
+   "note": "Uses your GOG/Steam copy, version 1.5.12620",
+   "bottom_pt": "HUD, mapa, inventário, amuletos e diálogos",
+   "note_pt": "Usa a cópia GOG/Steam 1.5.12620",
+   "release": "1.0.3",
+   "mb": 34
+  },
+  {
+   "status": "ready",
+   "console": "PC",
+   "folder": "hollow_knight_silksong",
+   "name": "Hollow Knight: Silksong",
+   "repo": "jakobkhansen/SilksongAndroid",
+   "bottom": "Interactive map, inventory, crests, tasks and journal",
+   "note": "Tested on the Thor; also targets other devices",
+   "bottom_pt": "Mapa interativo, inventário, crests, tarefas e diário",
+   "note_pt": "Testado no Thor, mas o projeto também mira outros aparelhos",
+   "release": "v2.2.0",
+   "mb": 67
+  },
+  {
+   "status": "ready",
+   "console": "PC",
+   "folder": "the_elder_scrolls_iii_morrowind",
+   "name": "The Elder Scrolls III: Morrowind",
+   "repo": "Josh-Daniels/OpenMW-DS",
+   "bottom": "Status, inventory, magic, journal and minimap",
+   "note": "The Thor is the default profile; Retroid is experimental",
+   "bottom_pt": "Status, inventário, magia, diário e minimapa",
+   "note_pt": "Thor é o perfil padrão; Retroid é experimental",
+   "release": "v1.4.0",
+   "mb": 68
+  },
+  {
+   "status": "ready",
+   "console": "PC",
+   "folder": "fallout_2",
+   "name": "Fallout 2",
+   "repo": "sirbilliams/Fallout2Ce-Dualscreen-Android",
+   "bottom": "Map, inventory, Pip-Boy, dialogue and barter",
+   "note": "The extra campaign picker is experimental",
+   "bottom_pt": "Mapa, inventário, Pip-Boy, diálogo e troca",
+   "note_pt": "O seletor de campanhas extras é experimental",
+   "release": "v2.1.1",
+   "mb": 12
+  },
+  {
+   "status": "ready",
+   "console": "PC",
+   "folder": "spongebob_employee_of_the_month",
+   "name": "SpongeBob Employee of the Month",
+   "repo": "sirbilliams/SpongebobEOTM-Android",
+   "bottom": "Inventory, map and touchpad",
+   "note": "About 60 fps on the Thor, according to the author",
+   "bottom_pt": "Inventário, mapa e touchpad",
+   "note_pt": "Cerca de 60 fps no Thor, segundo o autor",
+   "release": "v1.0",
+   "mb": 5
+  },
+  {
+   "status": "ready",
+   "console": "PC",
+   "folder": "jimmy_neutron_vs_jimmy_negatron",
+   "name": "Jimmy Neutron vs Jimmy Negatron",
+   "repo": "sirbilliams/neutron2-Android",
+   "bottom": "Companion panel",
+   "note": "Playable start to finish, according to the author; the APK is marked pre-release",
+   "bottom_pt": "Painel companheiro",
+   "note_pt": "Jogável do início ao fim, segundo o autor; o APK sai marcado como pre-release",
+   "release": "latest",
+   "mb": 19
+  },
+  {
+   "status": "ready",
+   "console": "PC",
+   "folder": "resident_evil_3_nemesis",
+   "name": "Resident Evil 3 Nemesis",
+   "repo": "RetroWave64/re3-recomp",
+   "bottom": "Live tracker",
+   "note": "Very recent project",
+   "bottom_pt": "Rastreador ao vivo",
+   "note_pt": "Projeto muito recente",
+   "release": "v1.1.2",
+   "mb": 87
+  },
+  {
+   "status": "ready",
+   "console": "PC",
+   "folder": "caesar_iii",
+   "name": "Caesar III",
+   "repo": "simonbrtrnd/augustus-thor",
+   "bottom": "Date, money, ratings, minimap and building",
+   "note": "",
+   "bottom_pt": "Data, dinheiro, índices, minimapa e construção",
+   "note_pt": "",
+   "release": "caesar3-thor-1.2",
+   "mb": 29
+  },
+  {
+   "status": "ready",
+   "console": "PC",
+   "folder": "balatro",
+   "name": "Balatro",
+   "repo": "rosbean/balatro-dualscreen",
+   "bottom": "Hand, shop, packs and menus",
+   "note": "Needs your Steam/Mac copy (version 1.0.1o)",
+   "bottom_pt": "Mão, loja, pacotes e menus",
+   "note_pt": "Precisa da cópia Steam/Mac (versão 1.0.1o)",
+   "release": "v1.0",
+   "mb": 15
+  },
+  {
+   "status": "ready",
+   "console": "GBA",
+   "folder": "the_legend_of_zelda_the_minish_cap",
+   "name": "The Legend of Zelda: The Minish Cap",
+   "repo": "samyost1/tmc-android",
+   "bottom": "Map, quest status and touch inventory",
+   "note": "The APK is debug-signed",
+   "bottom_pt": "Mapa, status das quests e inventário por toque",
+   "note_pt": "APK assinado em modo debug",
+   "release": "v1.2",
+   "mb": 27
+  },
+  {
+   "status": "ready",
+   "console": "PC",
+   "folder": "doom_uzdoom",
+   "name": "Doom (UZDoom)",
+   "repo": "andreyvelsk/com.mobilerpgpack.phone",
+   "bottom": "Automap, status bar and screen swap",
+   "note": "Covers Doom, Heretic, Hexen, Strife and Chex Quest",
+   "bottom_pt": "Mapa, barra de status e troca de telas",
+   "note_pt": "Cobre Doom, Heretic, Hexen, Strife e Chex Quest",
+   "release": "2.9.1-ds.1.0.2",
+   "mb": 92
+  },
+  {
+   "status": "ready",
+   "console": "PC",
+   "folder": "nethack",
+   "name": "NetHack",
+   "repo": "fancypantalons/Amphitere",
+   "bottom": "Configurable HUD and panels",
+   "note": "The author made it for their own Thor",
+   "bottom_pt": "HUD e painéis configuráveis",
+   "note_pt": "O autor fez para o próprio Thor",
+   "release": "Amphitere-5.0.0-2",
+   "mb": 20
+  },
+  {
+   "status": "ready",
+   "console": "PC",
+   "folder": "am2r",
+   "name": "AM2R",
+   "repo": "PatchDev-AM2ARM/AM2ARM",
+   "bottom": "Map, ammo and energy",
+   "note": "The project lists the Thor as tested; the Autopatcher is the legacy version",
+   "bottom_pt": "Mapa, munição e energia",
+   "note_pt": "A tabela do projeto lista o Thor como testado; o Autopatcher é o legado",
+   "release": "v1.6.4",
+   "mb": 615
+  },
+  {
+   "status": "ready",
+   "console": "PC",
+   "folder": "omori",
+   "name": "Omori",
+   "repo": "Plus-Cloud/OmoriDS",
+   "bottom": "Status, map, skills and bag",
+   "note": "",
+   "bottom_pt": "Status, mapa, habilidades e mochila",
+   "note_pt": "Sem licença publicada",
+   "release": "v1.0.2",
+   "mb": 33
+  },
+  {
+   "status": "ready",
+   "console": "N64",
+   "folder": "the_legend_of_zelda_ocarina_of_time",
+   "name": "The Legend of Zelda: Ocarina of Time",
+   "repo": "Dizax-git/Shipwright-Android-Dual-Screen-Bleeding-Edge",
+   "bottom": "Randomizer tracker",
+   "note": "The bottom screen is built for randomizers",
+   "bottom_pt": "Rastreador de randomizer",
+   "note_pt": "A tela de baixo é focada em randomizer; sem licença publicada",
+   "release": "sdr-v1.0.1",
+   "mb": 64
+  },
+  {
+   "status": "ready",
+   "console": "WII",
+   "folder": "wiids_collection",
+   "name": "WiiDS (collection)",
+   "repo": "Maddex712/WiiDS",
+   "bottom": "A custom screen for each game",
+   "note": "Includes Mario Kart Wii, NSMB Wii, Galaxy, Sunshine, Double Dash, Brawl, Pokémon XD/Colosseum and City Folk",
+   "bottom_pt": "Uma tela própria para cada jogo",
+   "note_pt": "Reúne Mario Kart Wii, NSMB Wii, Galaxy, Sunshine, Double Dash, Brawl, Pokémon XD/Colosseum e City Folk",
+   "name_pt": "WiiDS (coletânea)",
+   "release": "v2.0.0",
+   "mb": 625
+  },
+  {
+   "status": "almost",
+   "console": "SWITCH",
+   "folder": "the_legend_of_zelda_tears_of_the_kingdom",
+   "name": "The Legend of Zelda: Tears of the Kingdom",
+   "repo": "AurelioB/totk-android",
+   "bottom": "Status, map and inventory",
+   "note": "Published as a pre-release",
+   "bottom_pt": "Status, mapa e inventário",
+   "note_pt": "Publicado como pre-release",
+   "release": "v1.3.0",
+   "mb": 18
+  },
+  {
+   "status": "almost",
+   "console": "PS4",
+   "folder": "bloodborne",
+   "name": "Bloodborne",
+   "repo": "ducvd89/Bloodborne-Android",
+   "bottom": "Map with position, lamps and items",
+   "note": "Experimental, says the author; the emerytech fork is a Thor edition",
+   "bottom_pt": "Mapa com posição, lâmpadas e itens",
+   "note_pt": "O autor declara experimental; o fork emerytech é uma edição Thor",
+   "release": "android-2.4.1",
+   "mb": 58
+  },
+  {
+   "status": "almost",
+   "console": "PC",
+   "folder": "final_fantasy_viii",
+   "name": "Final Fantasy VIII",
+   "repo": "bhuiyah/ff8-recomp-android",
+   "bottom": "Party, GFs, junctions and world map",
+   "note": "Not at 1.0 yet",
+   "bottom_pt": "Party, GFs, junctions e mapa-múndi",
+   "note_pt": "Ainda antes da 1.0",
+   "release": "v0.4.16",
+   "mb": 102
+  },
+  {
+   "status": "almost",
+   "console": "PC",
+   "folder": "final_fantasy_vi",
+   "name": "Final Fantasy VI",
+   "repo": "GeigeeTech/AtmaRecomp",
+   "bottom": "Live party and save states",
+   "note": "Not at 1.0 yet",
+   "bottom_pt": "Party ao vivo e save states",
+   "note_pt": "Ainda antes da 1.0",
+   "release": "v0.1.4",
+   "mb": 123
+  },
+  {
+   "status": "almost",
+   "console": "PC",
+   "folder": "final_fantasy_iii",
+   "name": "Final Fantasy III",
+   "repo": "ausnick2001/OpenFF3-Enhanced",
+   "bottom": "Party, minimap and battle menus",
+   "note": "Experimental on Android, tested only on the Thor",
+   "bottom_pt": "Party, minimapa e menus de batalha",
+   "note_pt": "Android experimental, testado só no Thor",
+   "release": "v1.1.1",
+   "mb": 51
+  },
+  {
+   "status": "almost",
+   "console": "X360",
+   "folder": "dark_souls_ii_scholar_of_the_first_sin",
+   "name": "Dark Souls II: Scholar of the First Sin",
+   "repo": "Lazaer-YZY/ds2-sotfs-recomp",
+   "bottom": "Health, stamina, equipment and souls",
+   "note": "Beta; 60 fps at 720p on the Thor, according to the author",
+   "bottom_pt": "Vida, stamina, equipamento e almas",
+   "note_pt": "Beta; 60 fps em 720p no Thor, segundo o autor",
+   "release": "v0.6.1",
+   "mb": 41
+  },
+  {
+   "status": "almost",
+   "console": "X360",
+   "folder": "dragon_age_origins",
+   "name": "Dragon Age: Origins",
+   "repo": "mabencs/Dragon-Age-Origins-Recomp-Android-Duo",
+   "bottom": "Party, shortcuts, quests, map and codex",
+   "note": "Open alpha",
+   "bottom_pt": "Grupo, atalhos, quests, mapa e códice",
+   "note_pt": "Alpha aberta",
+   "release": "v0.2.8-alpha",
+   "mb": 73
+  },
+  {
+   "status": "almost",
+   "console": "X360",
+   "folder": "grand_theft_auto_v",
+   "name": "Grand Theft Auto V",
+   "repo": "marcm0de/FivePocket",
+   "bottom": "Map, phone and controls",
+   "note": "Alpha; needs a Windows PC to build, no direct APK",
+   "bottom_pt": "Mapa, celular e controles",
+   "note_pt": "Alpha; precisa de PC Windows para montar, não há APK direto"
+  },
+  {
+   "status": "almost",
+   "console": "X360",
+   "folder": "goldeneye_007",
+   "name": "GoldenEye 007",
+   "repo": "jeffory/GoldenEye-Recomp",
+   "bottom": "Weapon and ammo menu",
+   "note": "The author calls Thor support very early",
+   "bottom_pt": "Menu de armas e munição",
+   "note_pt": "O autor descreve o suporte ao Thor como muito inicial",
+   "release": "v1.7.1",
+   "mb": 33
+  },
+  {
+   "status": "almost",
+   "console": "XBOX",
+   "folder": "fight_night_round_3",
+   "name": "Fight Night Round 3",
+   "repo": "Oxide-Shift/FightNight3OGX",
+   "bottom": "Clock, health, damage, judges and touch corner work",
+   "note": "Alpha",
+   "bottom_pt": "Relógio, vida, dano, juízes e cuidados por toque",
+   "note_pt": "Alpha; sem licença publicada",
+   "release": "v84.5.0",
+   "mb": 104
+  },
+  {
+   "status": "almost",
+   "console": "XBOX",
+   "folder": "halo_combat_evolved",
+   "name": "Halo: Combat Evolved",
+   "repo": "manbearpig955i/Halo-CE-Dual-Screen",
+   "bottom": "Touch HUD, shields, ammo and radar",
+   "note": "Release has no version number; source not published",
+   "bottom_pt": "HUD com toque, escudo, munição e radar",
+   "note_pt": "Release sem número de versão; sem licença publicada",
+   "release": "Public",
+   "mb": 37
+  },
+  {
+   "status": "almost",
+   "console": "N64",
+   "folder": "banjo_kazooie",
+   "name": "Banjo-Kazooie",
+   "repo": "AurelioB/BanjoRecomp-Android",
+   "bottom": "Collectibles and completion percentage",
+   "note": "Dual screen is experimental; tested on the Thor",
+   "bottom_pt": "Colecionáveis e porcentagem",
+   "note_pt": "Tela dupla experimental; testado no Thor",
+   "release": "android-v0.1.2",
+   "mb": 9
+  },
+  {
+   "status": "almost",
+   "console": "N64",
+   "folder": "donkey_kong_64",
+   "name": "Donkey Kong 64",
+   "repo": "Bownz/Donkey-Kong-64-Recompiled-Android-DS",
+   "bottom": "Health, collectibles and move buttons",
+   "note": "Beta tested on the Thor",
+   "bottom_pt": "Vida, colecionáveis e botões de golpes",
+   "note_pt": "Beta testada no Thor",
+   "release": "v0.3.1-beta",
+   "mb": 15
+  },
+  {
+   "status": "almost",
+   "console": "PS1",
+   "folder": "crash_team_racing",
+   "name": "Crash Team Racing",
+   "repo": "igawa6/ctr-native-android",
+   "bottom": "Track map, positions, items and speedometer",
+   "note": "Version 0.1.0",
+   "bottom_pt": "Mapa da pista, posições, itens e velocímetro",
+   "note_pt": "Versão 0.1.0",
+   "release": "v0.1.0",
+   "mb": 8
+  },
+  {
+   "status": "almost",
+   "console": "PS1",
+   "folder": "tomba_2",
+   "name": "Tomba! 2",
+   "repo": "igawa6/Tomba2RecompDS",
+   "bottom": "Items, events, status and guide",
+   "note": "Playable end to end but still a preview, according to the author",
+   "bottom_pt": "Itens, eventos, status e guia",
+   "note_pt": "Jogável de ponta a ponta, mas ainda preview, segundo o autor",
+   "release": "v0.1.0",
+   "mb": 117
+  },
+  {
+   "status": "almost",
+   "console": "PS2",
+   "folder": "ratchet_and_clank",
+   "name": "Ratchet and Clank",
+   "repo": "HighDrexler/rerac-Android-APK-and-Ayn-Thor-Dual-Screen-Mod-Beta-",
+   "bottom": "Maps, menus, weapons and quick select",
+   "note": "Beta; the Thor is the only tested device",
+   "bottom_pt": "Mapas, menus, armas e seleção rápida",
+   "note_pt": "Beta; Thor é o único aparelho testado. O GAFT o lista como emulador, mas o ReRAC é reescrita",
+   "release": "v1.1",
+   "mb": 243
+  },
+  {
+   "status": "almost",
+   "console": "PS2",
+   "folder": "road_trip_adventure",
+   "name": "Road Trip Adventure",
+   "repo": "silentsudin/RoadTripAdventure-recomp",
+   "bottom": "Map, notebook, radio and lap times",
+   "note": "Developed on the Thor",
+   "bottom_pt": "Mapa, caderno, rádio e tempos de volta",
+   "note_pt": "Desenvolvido no Thor",
+   "release": "v0.2.3",
+   "mb": 50
+  },
+  {
+   "status": "almost",
+   "console": "DS",
+   "folder": "metroid_prime_hunters",
+   "name": "Metroid Prime: Hunters",
+   "repo": "aabrole/HuntersRecomp",
+   "bottom": "Original touch screen",
+   "note": "Some parts fall back to an interpreter",
+   "bottom_pt": "Tela de toque original",
+   "note_pt": "Há trechos com interpretador de reserva",
+   "release": "v0.2.5",
+   "mb": 102
+  },
+  {
+   "status": "almost",
+   "console": "DS",
+   "folder": "pokemon_platinum",
+   "name": "Pokémon Platinum",
+   "repo": "SilasMayes/pokeplatinum-thor",
+   "bottom": "Original bottom screen plus Gear panel",
+   "note": "The automatic APK is a pre-release",
+   "bottom_pt": "Tela de baixo original mais painel Gear",
+   "note_pt": "O APK automático é pre-release",
+   "release": "thor-android-latest",
+   "mb": 18
+  },
+  {
+   "status": "almost",
+   "console": "GBA",
+   "folder": "pokemon_emerald",
+   "name": "Pokémon Emerald",
+   "repo": "Goldoire/pokeemerald-dualscreen",
+   "bottom": "Gen 4 style battle, party, bag and map",
+   "note": "Not at 1.0 yet",
+   "bottom_pt": "Batalha estilo 4ª geração, party, mochila e mapa",
+   "note_pt": "Ainda antes da 1.0",
+   "release": "v0.6.0",
+   "mb": 9
+  },
+  {
+   "status": "almost",
+   "console": "GBA",
+   "folder": "dragon_ball_z_legacy_of_goku_trilogy",
+   "name": "Dragon Ball Z: The Legacy of Goku Trilogy",
+   "repo": "erpiopio/LegacyTrilogy-Thor",
+   "bottom": "Inventory, map, quests and status",
+   "note": "Buu's Fury is still experimental; debug APK; needs a GBA BIOS",
+   "bottom_pt": "Inventário, mapa, missões e status",
+   "note_pt": "O Buu's Fury ainda é experimental; APK de debug; exige BIOS de GBA",
+   "name_pt": "Dragon Ball Z: The Legacy of Goku Trilogia",
+   "release": "v1.0.0",
+   "mb": 63
+  },
+  {
+   "status": "almost",
+   "console": "WII",
+   "folder": "super_smash_bros_brawl",
+   "name": "Super Smash Bros. Brawl",
+   "repo": "RenaeTheRaven/BrawlRecompiled-Android",
+   "bottom": "Fight HUD",
+   "note": "Work in progress; also included in WiiDS",
+   "bottom_pt": "HUD da luta",
+   "note_pt": "Em andamento; também existe dentro do WiiDS",
+   "release": "builder-v0.5.9",
+   "mb": 89
+  },
+  {
+   "status": "almost",
+   "console": "SWITCH",
+   "folder": "diablo_iii",
+   "name": "Diablo III",
+   "repo": "harmssi/thor-d3",
+   "bottom": "Touch panel: inventory, map, quests",
+   "note": "Version 0.1.0; tested up to Act 1",
+   "bottom_pt": "Painel de toque: inventário, mapa, quests",
+   "note_pt": "Versão 0.1.0; testado até o Ato 1",
+   "release": "v0.1.0",
+   "mb": 13
+  },
+  {
+   "status": "almost",
+   "console": "PC",
+   "folder": "faster_than_light",
+   "name": "Faster Than Light",
+   "repo": "mrmushrooms11/FTLDS",
+   "bottom": "Systems, crew, weapons and enemy ship",
+   "note": "Version 0.24",
+   "bottom_pt": "Sistemas, tripulação, armas e nave inimiga",
+   "note_pt": "Versão 0.24; sem licença publicada",
+   "release": "v0.24",
+   "mb": 10
+  },
+  {
+   "status": "almost",
+   "console": "PC",
+   "folder": "command_and_conquer_red_alert_and_tiberian_dawn",
+   "name": "Command & Conquer: Red Alert and Tiberian Dawn",
+   "repo": "harmssi/thor-conquer",
+   "bottom": "Touch command bar and radar",
+   "note": "Version 0.5.0",
+   "bottom_pt": "Barra de comando por toque e radar",
+   "note_pt": "Versão 0.5.0",
+   "name_pt": "Command & Conquer: Red Alert e Tiberian Dawn",
+   "release": "v0.5.0",
+   "mb": 16
+  },
+  {
+   "status": "almost",
+   "console": "PC",
+   "folder": "command_and_conquer_red_alert_2",
+   "name": "Command & Conquer: Red Alert 2",
+   "repo": "harmssi/thor-ra2",
+   "bottom": "Command panel",
+   "note": "The Yuri faction is in beta",
+   "bottom_pt": "Painel de comando",
+   "note_pt": "A facção Yuri é beta",
+   "release": "v0.4.0",
+   "mb": 9
+  },
+  {
+   "status": "almost",
+   "console": "PC",
+   "folder": "command_and_conquer_generals_zero_hour",
+   "name": "Command & Conquer: Generals Zero Hour",
+   "repo": "ROM-HackZ/generals-zero-hour-ayn-thor",
+   "bottom": "Command panel",
+   "note": "Alpha; full campaign not validated",
+   "bottom_pt": "Painel de comando",
+   "note_pt": "Alpha; campanha completa não validada",
+   "release": "v0.1.0-alpha.8",
+   "mb": 50
+  },
+  {
+   "status": "almost",
+   "console": "PC",
+   "folder": "age_of_empires_ii",
+   "name": "Age of Empires II",
+   "repo": "harmssi/thor-aok",
+   "bottom": "Command panel",
+   "note": "The Conquerors civilizations are not playable",
+   "bottom_pt": "Painel de comando",
+   "note_pt": "As civilizações de The Conquerors não são jogáveis",
+   "release": "v0.3.0",
+   "mb": 8
+  },
+  {
+   "status": "almost",
+   "console": "PC",
+   "folder": "kknd2_krossfire",
+   "name": "KKND2 Krossfire",
+   "repo": "harmssi/thor-kknd2",
+   "bottom": "Build menu",
+   "note": "No aircraft; balance incomplete",
+   "bottom_pt": "Menu de construção",
+   "note_pt": "Sem aeronaves; balanceamento incompleto",
+   "release": "v0.2.0",
+   "mb": 15
+  },
+  {
+   "status": "almost",
+   "console": "PC",
+   "folder": "heroes_of_might_and_magic_iii",
+   "name": "Heroes of Might and Magic III",
+   "repo": "harmssi/thor-heroes3",
+   "bottom": "Touch panel",
+   "note": "Version 0.2.0",
+   "bottom_pt": "Painel de toque",
+   "note_pt": "Versão 0.2.0",
+   "release": "v0.2.0",
+   "mb": 36
+  },
+  {
+   "status": "almost",
+   "console": "PC",
+   "folder": "half_life",
+   "name": "Half-Life",
+   "repo": "harmssi/thor-halflife",
+   "bottom": "HEV suit HUD, weapons and ammo",
+   "note": "Version 0.2.0",
+   "bottom_pt": "HUD do traje HEV, armas e munição",
+   "note_pt": "Versão 0.2.0",
+   "release": "v0.2.0",
+   "mb": 15
+  },
+  {
+   "status": "almost",
+   "console": "PC",
+   "folder": "tomb_raider_i_iii_remastered",
+   "name": "Tomb Raider I-III Remastered",
+   "repo": "NiceKaleido/Thor-Raider-1-3",
+   "bottom": "Status, 3D inventory, map and saves",
+   "note": "Only Steam build 25209630",
+   "bottom_pt": "Status, inventário 3D, mapa e saves",
+   "note_pt": "Só a build Steam 25209630; sem licença publicada",
+   "release": "v0.3.0",
+   "mb": 107
+  },
+  {
+   "status": "almost",
+   "console": "PC",
+   "folder": "brotato",
+   "name": "Brotato",
+   "repo": "minic00pers/TwiceBaked",
+   "bottom": "Status panel",
+   "note": "Version 0.1.2",
+   "bottom_pt": "Painel de status",
+   "note_pt": "Versão 0.1.2",
+   "release": "v0.1.2",
+   "mb": 102
+  },
+  {
+   "status": "almost",
+   "console": "PC",
+   "folder": "selaco",
+   "name": "Selaco",
+   "repo": "danillogical/GZSelaco-android",
+   "bottom": "Codex, objectives and stats",
+   "note": "Version 0.4.0; tested on the Thor",
+   "bottom_pt": "Códice, objetivos e estatísticas",
+   "note_pt": "Versão 0.4.0; testado no Thor",
+   "release": "v0.4.0",
+   "mb": 12
+  },
+  {
+   "status": "almost",
+   "console": "PC",
+   "folder": "wildermyth",
+   "name": "Wildermyth",
+   "repo": "hung-eggie-do-covergo/wildermyth-android",
+   "bottom": "Hero sheet, map and threats",
+   "note": "Version 0.9.7",
+   "bottom_pt": "Ficha do herói, mapa e ameaças",
+   "note_pt": "Versão 0.9.7",
+   "release": "v0.9.7",
+   "mb": 150
+  },
+  {
+   "status": "almost",
+   "console": "PC",
+   "folder": "theme_hospital",
+   "name": "Theme Hospital",
+   "repo": "mrmushrooms11/themehospitalthor",
+   "bottom": "Building, staff and finances",
+   "note": "Release has no version number",
+   "bottom_pt": "Construção, equipe e finanças",
+   "note_pt": "Release sem número de versão",
+   "release": "themehospitalthor",
+   "mb": 34
+  },
+  {
+   "status": "almost",
+   "console": "PC",
+   "folder": "fallout_1",
+   "name": "Fallout 1",
+   "repo": "sirbilliams/Fallout1Ce-Dualscreen-Android",
+   "bottom": "Map and combat panel",
+   "note": "Pre-release",
+   "bottom_pt": "Mapa e painel de combate",
+   "note_pt": "Pre-release",
+   "release": "latest",
+   "mb": 3
+  },
+  {
+   "status": "almost",
+   "console": "PC",
+   "folder": "jimmy_neutron_boy_genius",
+   "name": "Jimmy Neutron Boy Genius",
+   "repo": "sirbilliams/neutron1-Android",
+   "bottom": "Info-only panel",
+   "note": "The README still mentions rc4 with no final Thor test, despite release 1.0.0",
+   "bottom_pt": "Painel só informativo",
+   "note_pt": "O README ainda fala em rc4, sem teste final no Thor, apesar da release 1.0.0",
+   "release": "v1.0.0",
+   "mb": 18
+  },
+  {
+   "status": "almost",
+   "console": "PS4",
+   "folder": "pt_silent_hills",
+   "name": "P.T. (Silent Hills)",
+   "repo": "StoneColdOS/pt-pc",
+   "bottom": "Clock and subtitles",
+   "note": "Experimental; made on the Thor Max",
+   "bottom_pt": "Relógio e legendas",
+   "note_pt": "Experimental; feito no Thor Max",
+   "release": "android-v0.2.6",
+   "mb": 82
+  },
+  {
+   "status": "almost",
+   "console": "ANDROID",
+   "folder": "pokemon_showdown",
+   "name": "Pokémon Showdown",
+   "repo": "castdrian/showdown-ds",
+   "bottom": "Moves, party and menu",
+   "note": "Alpha; not a recompilation",
+   "bottom_pt": "Golpes, party e menu",
+   "note_pt": "Alpha; não é recompilação",
+   "release": "v0.1.2-alpha.41",
+   "mb": 6
+  },
+  {
+   "status": "almost",
+   "console": "PC",
+   "folder": "stardew_valley",
+   "name": "Stardew Valley",
+   "repo": "Ekyso/Cinderbox",
+   "bottom": "Inventory, today, gifts and crafting",
+   "note": "Two pieces: APK and mod",
+   "bottom_pt": "Inventário, hoje, presentes e criação",
+   "note_pt": "São duas peças: APK e mod",
+   "release": "0.8.1",
+   "mb": 61
+  },
+  {
+   "status": "adapt",
+   "console": "GCN",
+   "folder": "the_legend_of_zelda_twilight_princess",
+   "name": "The Legend of Zelda: Twilight Princess",
+   "repo": "igawa6/dusklight",
+   "bottom": "Maps, inventory and Wii U style collection",
+   "note": "Mature; mentions the Thor only as an example",
+   "bottom_pt": "Mapas, inventário e coleção estilo Wii U",
+   "note_pt": "Maduro; cita o Thor só como exemplo",
+   "release": "v2.0.3-ds-3.0.3",
+   "mb": 62
+  },
+  {
+   "status": "adapt",
+   "console": "SNES",
+   "folder": "the_legend_of_zelda_a_link_to_the_past",
+   "name": "The Legend of Zelda: A Link to the Past",
+   "repo": "samyost1/zelda3-android",
+   "bottom": "Map, dungeons and touch inventory",
+   "note": "Mature. Moon Pearl is another port, with no documented second screen",
+   "bottom_pt": "Mapa, masmorras e inventário por toque",
+   "note_pt": "Maduro. O Moon Pearl é outro port, sem segunda tela documentada",
+   "release": "v2.0",
+   "mb": 10
+  },
+  {
+   "status": "adapt",
+   "console": "GBC",
+   "folder": "the_legend_of_zelda_oracle_of_ages_and_seasons",
+   "name": "The Legend of Zelda: Oracle of Ages and Seasons",
+   "repo": "kirby-letsgo/oracles-decomp",
+   "bottom": "Maps, inventory and guide",
+   "note": "Mature; the dual-screen docs target the Retroid",
+   "bottom_pt": "Mapas, inventário e guia",
+   "note_pt": "Maduro; a documentação de tela dupla fala do Retroid",
+   "name_pt": "The Legend of Zelda: Oracle of Ages e Seasons",
+   "release": "v1.0.15",
+   "mb": 27
+  },
+  {
+   "status": "adapt",
+   "console": "WIIU",
+   "folder": "the_legend_of_zelda_the_wind_waker_hd",
+   "name": "The Legend of Zelda: The Wind Waker HD",
+   "repo": "GreenNaugahyde/ZeldaWWHDRecompAndroid",
+   "bottom": "GamePad screen fitted to the panel",
+   "note": "Already fixes the Thor aspect ratio; close to 1.0",
+   "bottom_pt": "Tela do GamePad ajustada ao painel",
+   "note_pt": "Já corrige a proporção do Thor; perto da 1.0",
+   "release": "v0.9.9f",
+   "mb": 76
+  },
+  {
+   "status": "adapt",
+   "console": "GBA",
+   "folder": "tactics_ogre_the_knight_of_lodis",
+   "name": "Tactics Ogre: The Knight of Lodis",
+   "repo": "lucdubois/KnightOfLodisRecomp",
+   "bottom": "Unit, stats and inventory",
+   "note": "",
+   "bottom_pt": "Unidade, atributos e inventário",
+   "note_pt": "",
+   "release": "v1.3",
+   "mb": 104
+  },
+  {
+   "status": "adapt",
+   "console": "N64",
+   "folder": "harvest_moon_64",
+   "name": "Harvest Moon 64",
+   "repo": "igawa6/HarvestMoon64Recomp",
+   "bottom": "Clock, calendar, money and tools",
+   "note": "",
+   "bottom_pt": "Relógio, calendário, dinheiro e ferramentas",
+   "note_pt": "",
+   "release": "v0.2.0",
+   "mb": 7
+  },
+  {
+   "status": "adapt",
+   "console": "PS1",
+   "folder": "castlevania_symphony_of_the_night",
+   "name": "Castlevania: Symphony of the Night",
+   "repo": "pettersdark/SymphonyRecomp-DUAL",
+   "bottom": "Map, equipment and relics",
+   "note": "Experimental",
+   "bottom_pt": "Mapa, equipamento e relíquias",
+   "note_pt": "Experimental; sem licença publicada",
+   "release": "v0.22",
+   "mb": 42
+  },
+  {
+   "status": "adapt",
+   "console": "GCN",
+   "folder": "paper_mario_the_thousand_year_door",
+   "name": "Paper Mario: The Thousand-Year Door",
+   "repo": "LLCOOLT/paper-cut",
+   "bottom": "The game's full menus",
+   "note": "The Thor crash fixes were not tested on a Thor by the author",
+   "bottom_pt": "Menus completos do jogo",
+   "note_pt": "As correções para travamentos no Thor não foram testadas em um Thor pelo autor",
+   "release": "v0.6.0",
+   "mb": 108
+  },
+  {
+   "status": "adapt",
+   "console": "PC",
+   "folder": "might_and_magic_vii",
+   "name": "Might and Magic VII",
+   "repo": "yakalmighty/Might-and-Magic-7-Duo",
+   "bottom": "Game panels",
+   "note": "Tested on the Retroid Pocket Duo, not on the Thor",
+   "bottom_pt": "Painéis do jogo",
+   "note_pt": "Testado no Retroid Pocket Duo, não no Thor",
+   "release": "v0.2.6",
+   "mb": 17
+  },
+  {
+   "status": "adapt",
+   "console": "PC",
+   "folder": "torchlight",
+   "name": "Torchlight",
+   "repo": "GreenSwampDweller/torchlight-rekindled",
+   "bottom": "Minimap only",
+   "note": "Good candidate for inventory and skills",
+   "bottom_pt": "Só o minimapa",
+   "note_pt": "Bom candidato a ganhar inventário e habilidades",
+   "release": "1.2.0",
+   "mb": 6
+  },
+  {
+   "status": "adapt",
+   "console": "PC",
+   "folder": "minecraft",
+   "name": "Minecraft",
+   "repo": "NaiSenshin/ShulkDS",
+   "bottom": "Minimap, inventory and crafting",
+   "note": "Built for the Retroid Pocket Duo; its README calls Thor support partial",
+   "bottom_pt": "Minimapa, inventário e criação",
+   "note_pt": "Focado no Retroid Pocket Duo; o próprio README trata o Thor como parcial",
+   "release": "v1.0.7",
+   "mb": 39
+  },
+  {
+   "status": "adapt",
+   "console": "PC",
+   "folder": "fusionfall",
+   "name": "FusionFall",
+   "repo": "rsigristc/OpenFusion-Pocket",
+   "bottom": "Map, nanos, missions and email",
+   "note": "Multi-device",
+   "bottom_pt": "Mapa, nanos, missões e e-mail",
+   "note_pt": "Multi-aparelho",
+   "release": "v3.1",
+   "mb": 112
+  },
+  {
+   "status": "adapt",
+   "console": "GB",
+   "folder": "pokemon_gen_1_to_3",
+   "name": "Pokémon (generations 1 to 3)",
+   "repo": "bryanthaboi/gen1recomp",
+   "bottom": "Map, Pokédex and touch battles (Kanto Gear mod)",
+   "note": "Two pieces: APK and mod",
+   "bottom_pt": "Mapa, Pokédex e batalha por toque (mod Kanto Gear)",
+   "note_pt": "São duas peças: APK e mod",
+   "name_pt": "Pokémon (gerações 1 a 3)",
+   "release": "v0.4.9",
+   "mb": 44
+  },
+  {
+   "status": "adapt",
+   "console": "ANDROID",
+   "folder": "chrono_trigger",
+   "name": "Chrono Trigger",
+   "repo": "kalenjohnson/chrono-duo",
+   "bottom": "Map, party and battle menu",
+   "note": "Needs the official game installed",
+   "bottom_pt": "Mapa, party e menu de batalha",
+   "note_pt": "Exige o jogo oficial instalado",
+   "release": "v0.8",
+   "mb": 2
+  },
+  {
+   "status": "adapt",
+   "console": "ANDROID",
+   "folder": "gta_san_andreas",
+   "name": "GTA San Andreas",
+   "repo": "Gamersmood/SA-Companion",
+   "bottom": "Map, health, money and weapons",
+   "note": "Two pieces; tested only on the Thor Max",
+   "bottom_pt": "Mapa, vida, dinheiro e armas",
+   "note_pt": "São duas peças; testado só no Thor Max",
+   "release": "v1.0.0",
+   "mb": 6
+  },
+  {
+   "status": "adapt",
+   "console": "ANDROID",
+   "folder": "terraria",
+   "name": "Terraria",
+   "repo": "Skifchara/terraria-dualscreen-companion",
+   "bottom": "Inventory, crafting and map",
+   "note": "Depends on the paid TL Pro loader",
+   "bottom_pt": "Inventário, criação e mapa",
+   "note_pt": "Depende do carregador pago TL Pro",
+   "release": "v1.0.9",
+   "mb": 0
+  }
+ ],
+ "watchlist": {
+  "incomplete": [
+   {
+    "console": "PS2",
+    "name": "Dark Cloud",
+    "how": "Port of the decompilation (Chronicle)",
+    "bottom": "Items, weapons and character swap",
+    "note": "Made for the Thor, but no APK: it only needs to be compiled (Linux script included)",
+    "repos": [
+     "SirTobyGirl/Chronicle-Dual-Screen",
+     "TheMoonPeople/Chronicle"
+    ]
+   },
+   {
+    "console": "PS3",
+    "name": "Ratchet and Clank A Crack in Time",
+    "how": "Static recompilation (ps3recomp)",
+    "bottom": "Weapons, map and status, according to lists",
+    "note": "The README mentions an Android version, but there is no APK",
+    "repos": [
+     "HighDrexler/RACiT"
+    ]
+   },
+   {
+    "console": "GCN",
+    "name": "Luigi's Mansion",
+    "how": "Native recompilation on Aurora",
+    "bottom": "Not documented",
+    "note": "No APK released",
+    "repos": [
+     "sirbilliams/LMRecomp-Dualscreen"
+    ]
+   },
+   {
+    "console": "GCN",
+    "name": "Harvest Moon Magical Melody",
+    "how": "Native recompilation, with an APK",
+    "bottom": "None documented",
+    "note": "Missing the second screen",
+    "repos": [
+     "RodoLy/HMMMGC"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Super Smash Bros. Ultimate",
+    "how": "ARM64 code rewritten for Android",
+    "bottom": "Fighter cards",
+    "note": "Test builds only; the project says there is no public release",
+    "repos": [
+     "elliott-groves/peanuts-native",
+     "igawa6/eden-duo-companions"
+    ]
+   },
+   {
+    "console": "ANDROID",
+    "name": "N.O.V.A. HD",
+    "how": "Modified original Android game",
+    "bottom": "Tactical visor controls",
+    "note": "Repository offline (404), and the published build bundled game data",
+    "repos": [
+     "Retro-Recomp/N.O.V.A.-HD-Reborn"
+    ]
+   }
+  ],
+  "embedded": [
+   {
+    "console": "PS4",
+    "name": "Gravity Rush 2",
+    "how": "Single APK, but the x86 code runs in FEXCore",
+    "bottom": "Map, missions and talismans",
+    "note": "Alpha; FEXCore could be replaced by converted code, as Bloodborne did",
+    "repos": [
+     "gabew100/GR2port-android"
+    ]
+   },
+   {
+    "console": "PS4",
+    "name": "Shadow of the Colossus",
+    "how": "Single APK with FEXCore and a shadPS4 base",
+    "bottom": "None documented",
+    "note": "Tested on the Odin 3, not on the Thor",
+    "repos": [
+     "AjncSystem/ShadowOfTheColossus-Android"
+    ]
+   },
+   {
+    "console": "PC",
+    "name": "Diablo II",
+    "how": "APK with Wine and Box64 inside",
+    "bottom": "Character, skills, quests and inventory",
+    "note": "",
+    "repos": [
+     "harmssi/thor-d2"
+    ]
+   },
+   {
+    "console": "PC",
+    "name": "The Elder Scrolls V: Skyrim",
+    "how": "APK with Wine/Proton and FEX/Box64",
+    "bottom": "Map, inventory and HUD",
+    "note": "",
+    "repos": [
+     "Plus-Cloud/SkyrimSE-DualScreen",
+     "andreyvelsk/SkyrimWebMonitor"
+    ]
+   },
+   {
+    "console": "PC",
+    "name": "World of Warcraft",
+    "how": "Windows ARM64 client on Wine",
+    "bottom": "Map, quests, bags and chat",
+    "note": "The CPU code runs natively; only Windows is translated",
+    "repos": [
+     "Jreese702/DS-Forever",
+     "wyattabuntjer/AYN-Thor-WoW-Launcher",
+     "jaredgei/wow-forever-android"
+    ]
+   },
+   {
+    "console": "PC",
+    "name": "Motherload",
+    "how": "Ruffle Flash emulator",
+    "bottom": "Live panel",
+    "note": "",
+    "repos": [
+     "AliasGprime/drillpod"
+    ]
+   },
+   {
+    "console": "SNES",
+    "name": "EarthBound",
+    "how": "LakeSnes emulator inside",
+    "bottom": "Map, party, inventory and objective",
+    "note": "Looks native, but it is an emulator underneath",
+    "repos": [
+     "dylosama/EarthboundDS"
+    ]
+   },
+   {
+    "console": "SNES",
+    "name": "Super Metroid",
+    "how": "RetroArch with bsnes-hd",
+    "bottom": "Map, items and ammo",
+    "note": "The snesrev/sm reimplementation could be the base of a native port",
+    "repos": [
+     "Raekwon1603/super_metroid-android",
+     "Raekwon1603/RetroArch",
+     "snesrev/sm",
+     "doctor-utsugi/smz3-universe"
+    ]
+   },
+   {
+    "console": "NES",
+    "name": "Kirby's Adventure",
+    "how": "NES emulator inside",
+    "bottom": "Ability deck",
+    "note": "",
+    "repos": [
+     "juryduty2/KirbyDeck"
+    ]
+   },
+   {
+    "console": "PS1",
+    "name": "Digimon World 2003",
+    "how": "PCSX-ReARMed emulator inside",
+    "bottom": "Battle, maps, partners and guide",
+    "note": "",
+    "repos": [
+     "rsigristc/DW3-DS-Android"
+    ]
+   },
+   {
+    "console": "GCN",
+    "name": "Resident Evil 2",
+    "how": "Modified Dolphin emulator",
+    "bottom": "Map, health and inventory",
+    "note": "",
+    "repos": [
+     "mesho3d/RE2DS"
+    ]
+   }
+  ],
+  "external": [
+   {
+    "console": "PC",
+    "name": "Fallout New Vegas",
+    "how": "GameNative (Wine)",
+    "bottom": "Full Pip-Boy",
+    "note": "",
+    "repos": [
+     "EdJones01/FNVDS"
+    ]
+   },
+   {
+    "console": "PC",
+    "name": "Fallout 4",
+    "how": "Windows layer (Wine/Proton)",
+    "bottom": "Pip-Boy",
+    "note": "",
+    "repos": [
+     "harmssi/thor-pipboy"
+    ]
+   },
+   {
+    "console": "PC",
+    "name": "Final Fantasy XII",
+    "how": "GameNative (Wine)",
+    "bottom": "Map, gambits, licenses and equipment",
+    "note": "",
+    "repos": [
+     "Cybranfox/ffxii-thor-companion"
+    ]
+   },
+   {
+    "console": "PC",
+    "name": "Final Fantasy XIV",
+    "how": "Game on a PC, panel over the local network",
+    "bottom": "Action bar, map and chat",
+    "note": "",
+    "repos": [
+     "PhyroPhyro/thor-xiv-companion"
+    ]
+   },
+   {
+    "console": "PC",
+    "name": "GTA IV and V",
+    "how": "Wine/Proton",
+    "bottom": "Health, ammo, radio and weapons",
+    "note": "For GTA V there is the FivePocket recompilation",
+    "repos": [
+     "BrianJr03/GrandTheftCompanion"
+    ]
+   },
+   {
+    "console": "PC",
+    "name": "Hades",
+    "how": "GameNative (Wine)",
+    "bottom": "Boons, run and progress",
+    "note": "",
+    "repos": [
+     "gbppimentel-dev/underworld-companion"
+    ]
+   },
+   {
+    "console": "PC",
+    "name": "Project Zomboid",
+    "how": "Zomdroid plus a mod and an app",
+    "bottom": "Inventory, crafting, status and vehicle",
+    "note": "",
+    "repos": [
+     "Space001000/ZomboidDS"
+    ]
+   },
+   {
+    "console": "PC",
+    "name": "Sephiria",
+    "how": "PC game plus a mod and an app",
+    "bottom": "Health, map and backpack",
+    "note": "",
+    "repos": [
+     "SibiryakovSA/SephiriaCompanion"
+    ]
+   },
+   {
+    "console": "PSP",
+    "name": "Monster Hunter Portable 3rd",
+    "how": "PPSSPP and a reference app",
+    "bottom": "Database, not linked to the game",
+    "note": "",
+    "repos": [
+     "waillio-pers/MHP3ThorCompanion"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "New Pokémon Snap",
+    "how": "Eden Duo",
+    "bottom": "Maps, Photodex and requests",
+    "note": "",
+    "repos": [
+     "gbppimentel-dev/snap-companion"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Animal Crossing New Horizons",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Inventory, Critterpedia, recipes and map",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "The Binding of Isaac Repentance",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Map, items and cards",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Castlevania Belmont's Curse",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Map and equipment",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Chained Echoes",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Map, turns and skills",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Crash Team Racing Nitro-Fueled",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Track, positions and speedometer",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Cult of the Lamb",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Cult, followers and inventory",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Dave the Diver",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Map, oxygen and cargo",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Digimon Story Time Stranger",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Party, missions and guide",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Dragon Quest III HD-2D",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Map, party and bag",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Farming Simulator",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Map, garage and finances",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Final Fantasy Resonance",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Map, party and battle",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Fire Emblem Three Houses",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Maps, units and calendar",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Fire Emblem Engage",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Army, units and maps",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Kirby's Return to Dream Land Deluxe",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Stage, abilities and map",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Mario Kart 8 Deluxe",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Positions, map and item",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Mario and Luigi Brothership",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Maps, items and equipment",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Super Mario Bros Wonder",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Stage progress and collectibles",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Super Mario Odyssey",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Map, moons and tasks",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Metroid Prime Remastered",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Map, visors and log",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Metroid Dread",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Map, items and EMMI zones",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Monster Sanctuary",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Map, combat and team",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "My Time at Sandrock",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Calendar, quests and inventory",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Octopath Traveler 0",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Map, party and battle",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Pokémon Brilliant Diamond and Shining Pearl",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Pokétch, party and map",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Pokémon Sword and Shield",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Party, Pokédex and map",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Pokémon Legends Arceus",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Map, Pokédex and research",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Pokémon Legends Z-A",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Party, map and missions",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Pokémon Mystery Dungeon Rescue Team DX",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Team, dungeon and jobs",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Persona 3 Portable",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Menus, battle and map",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Persona 5 Royal",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Skills, confidants and map",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Resident Evil 4",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Map, attaché case and ammo",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Star Ocean The Second Story R",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Party, map and battle",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "VA-11 Hall-A",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Drink mixing and portraits",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Xenoblade Chronicles 3",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Map, party and quests",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Xenoblade Chronicles X",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "FrontierNav, party and Skell",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "Yoru Tomosu",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Dialogue history and gallery",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "The Legend of Zelda: Link's Awakening",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Inventory and map",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "The Legend of Zelda: Echoes of Wisdom",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Map, echoes and items",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "The Legend of Zelda: Skyward Sword HD",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Touch sword, maps and items",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   },
+   {
+    "console": "SWITCH",
+    "name": "The Legend of Zelda: Breath of the Wild",
+    "how": "Eden Duo emulator (Switch)",
+    "bottom": "Map, inventory and quests",
+    "note": "",
+    "repos": [
+     "igawa6/eden-duo-companions",
+     "igawa6/eden-duo"
+    ]
+   }
+  ]
+ }
+}

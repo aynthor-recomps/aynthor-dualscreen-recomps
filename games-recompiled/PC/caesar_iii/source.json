@@ -1,0 +1,22 @@
+{
+ "source": [
+  {
+   "path": "source",
+   "project": "simonbrtrnd/augustus-thor",
+   "url": "https://github.com/simonbrtrnd/augustus-thor.git",
+   "commit": "4837805572ad578e8b8b336ccb3bca94df071246"
+  },
+  {
+   "path": "source/ext/easyav1",
+   "project": "crudelios/easyav1",
+   "url": "https://github.com/crudelios/easyav1",
+   "commit": "e844a398adad3c645edd853ada8aa6b4ccc07a06"
+  },
+  {
+   "path": "source/ext/easyav1/ext/dav1d",
+   "project": "code.videolan.org/videolan/dav1d",
+   "url": "https://code.videolan.org/videolan/dav1d.git",
+   "commit": "1cfad6dbca24fa5b4ab4853617e275281c5b8f78"
+  }
+ ]
+}

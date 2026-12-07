@@ -1,0 +1,292 @@
+{
+ "source": [
+  {
+   "path": "source",
+   "project": "AurelioB/BanjoRecomp-Android",
+   "url": "https://github.com/AurelioB/BanjoRecomp-Android.git",
+   "commit": "2966e05b808afdf7fb82cb3f07397aa9383b02f1"
+  },
+  {
+   "path": "source/BanjoRecompSyms",
+   "project": "BanjoRecomp/BanjoRecompSyms",
+   "url": "https://github.com/BanjoRecomp/BanjoRecompSyms",
+   "commit": "6820055ca076e94e30e53d917bd9e5f71c28ca20"
+  },
+  {
+   "path": "source/lib/N64ModernRuntime",
+   "project": "AurelioB/N64ModernRuntime",
+   "url": "https://github.com/AurelioB/N64ModernRuntime.git",
+   "commit": "3fc2e3021d66cabe59591392bd65440c6c526830"
+  },
+  {
+   "path": "source/lib/RecompFrontend",
+   "project": "AurelioB/RecompFrontend",
+   "url": "https://github.com/AurelioB/RecompFrontend.git",
+   "commit": "497fbdd4368d742b355ff946b1130031905b80ae"
+  },
+  {
+   "path": "source/lib/adrenotools",
+   "project": "bylaws/libadrenotools",
+   "url": "https://github.com/bylaws/libadrenotools.git",
+   "commit": "8fae8ce254dfc1344527e05301e43f37dea2df80"
+  },
+  {
+   "path": "source/lib/bk-decomp",
+   "project": "gitlab.com/banjo.decomp/banjo-kazooie",
+   "url": "https://gitlab.com/banjo.decomp/banjo-kazooie",
+   "commit": "351ca1580c10e550160ac11c77824fa9a498015e"
+  },
+  {
+   "path": "source/lib/rt64",
+   "project": "AurelioB/rt64",
+   "url": "https://github.com/AurelioB/rt64.git",
+   "commit": "d0b87e6e65043d6892873bdd3e5fcfa874a93e12"
+  },
+  {
+   "path": "source/lib/N64ModernRuntime/N64Recomp",
+   "project": "N64Recomp/N64Recomp",
+   "url": "https://github.com/N64Recomp/N64Recomp",
+   "commit": "81213c1831fab2521a6a5459c67b63437d67e253"
+  },
+  {
+   "path": "source/lib/N64ModernRuntime/thirdparty/miniz",
+   "project": "richgel999/miniz",
+   "url": "https://github.com/richgel999/miniz",
+   "commit": "8573fd7cd6f49b262a0ccc447f3c6acfc415e556"
+  },
+  {
+   "path": "source/lib/N64ModernRuntime/thirdparty/o1heap",
+   "project": "N64Recomp/o1heap",
+   "url": "https://github.com/N64Recomp/o1heap",
+   "commit": "a124b850791db2a33f7354d2b0aa7da821cef6f5"
+  },
+  {
+   "path": "source/lib/N64ModernRuntime/thirdparty/xxHash",
+   "project": "Cyan4973/xxHash",
+   "url": "https://github.com/Cyan4973/xxHash.git",
+   "commit": "ac3a25da3d957d9ef3e4114d9f8332d34ce83a46"
+  },
+  {
+   "path": "source/lib/adrenotools/lib/linkernsbypass",
+   "project": "bylaws/liblinkernsbypass/",
+   "url": "https://github.com/bylaws/liblinkernsbypass/",
+   "commit": "aa3975893d83ef1bc84c321ec60c65fbf1287887"
+  },
+  {
+   "path": "source/lib/bk-decomp/tools/asm-differ",
+   "project": "simonlindholm/asm-differ",
+   "url": "https://github.com/simonlindholm/asm-differ.git",
+   "commit": "ddb2fad1b73d4d7483d483fb833cad4564a5fc01"
+  },
+  {
+   "path": "source/lib/bk-decomp/tools/asm-processor",
+   "project": "simonlindholm/asm-processor",
+   "url": "https://github.com/simonlindholm/asm-processor.git",
+   "commit": "42e7ccaf1883279c7fe2f9d338ff3383175aa97f"
+  },
+  {
+   "path": "source/lib/bk-decomp/tools/bk_asset_tool",
+   "project": "MittenzHugg/bk_asset_tool",
+   "url": "https://github.com/MittenzHugg/bk_asset_tool.git",
+   "commit": "2e759b5716b42649ebb90429c6eb8c593370034f"
+  },
+  {
+   "path": "source/lib/bk-decomp/tools/bk_rom_compressor",
+   "project": "MittenzHugg/bk_rom_compressor",
+   "url": "https://github.com/MittenzHugg/bk_rom_compressor.git",
+   "commit": "272180b527b01c0023dc2ab02bdfdfd373670906"
+  },
+  {
+   "path": "source/lib/bk-decomp/tools/ido-static-recomp",
+   "project": "Emill/ido-static-recomp",
+   "url": "https://github.com/Emill/ido-static-recomp.git",
+   "commit": "6f1acba32b6d7b97eabb8387bbe9641b9ebed118"
+  },
+  {
+   "path": "source/lib/bk-decomp/tools/n64splat",
+   "project": "ethteck/splat",
+   "url": "https://github.com/ethteck/splat",
+   "commit": "785e97b60418f9d56aca2dfd3374433f7bf92228"
+  },
+  {
+   "path": "source/lib/N64ModernRuntime/N64Recomp/lib/ELFIO",
+   "project": "serge1/ELFIO",
+   "url": "https://github.com/serge1/ELFIO",
+   "commit": "ad8b641f9682b6091ba8b9f7c8152255c1a2c803"
+  },
+  {
+   "path": "source/lib/N64ModernRuntime/N64Recomp/lib/fmt",
+   "project": "fmtlib/fmt",
+   "url": "https://github.com/fmtlib/fmt",
+   "commit": "407c905e45ad75fc29bf0f9bb7c5c2fd3475976f"
+  },
+  {
+   "path": "source/lib/N64ModernRuntime/N64Recomp/lib/rabbitizer",
+   "project": "Decompollaborate/rabbitizer",
+   "url": "https://github.com/Decompollaborate/rabbitizer",
+   "commit": "e0d8003047938e2ec3697eaf8d61a84d11d17b43"
+  },
+  {
+   "path": "source/lib/N64ModernRuntime/N64Recomp/lib/sljit",
+   "project": "zherczeg/sljit",
+   "url": "https://github.com/zherczeg/sljit",
+   "commit": "f6326087b3404efb07c6d3deed97b3c3b8098c0c"
+  },
+  {
+   "path": "source/lib/N64ModernRuntime/N64Recomp/lib/tomlplusplus",
+   "project": "marzer/tomlplusplus",
+   "url": "https://github.com/marzer/tomlplusplus",
+   "commit": "1f7884e59165e517462f922e7b6de131bd9844f3"
+  },
+  {
+   "path": "source/lib/RecompFrontend/recompui/lib/RmlUi",
+   "project": "mikke89/RmlUi",
+   "url": "https://github.com/mikke89/RmlUi",
+   "commit": "7a06f27db04fe5d13a5dacc19b2b4544673a4eca"
+  },
+  {
+   "path": "source/lib/RecompFrontend/recompui/lib/freetype-windows-binaries",
+   "project": "ubawurinna/freetype-windows-binaries/",
+   "url": "https://github.com/ubawurinna/freetype-windows-binaries/",
+   "commit": "9124a2073f3a7055726be46bab1d54bf14f68f63"
+  },
+  {
+   "path": "source/lib/RecompFrontend/recompui/lib/lunasvg",
+   "project": "sammycage/lunasvg",
+   "url": "https://github.com/sammycage/lunasvg",
+   "commit": "83c58df8103dc7dca423dfd824992af94d49bed6"
+  },
+  {
+   "path": "source/lib/bk-decomp/tools/bk_asset_tool/rarezip",
+   "project": "MittenzHugg/rarezip",
+   "url": "https://github.com/MittenzHugg/rarezip.git",
+   "commit": "0dc629be232cdcba9d17ceb9ef4ce4ab573d860c"
+  },
+  {
+   "path": "source/lib/bk-decomp/tools/bk_rom_compressor/rarezip",
+   "project": "MittenzHugg/rarezip",
+   "url": "https://github.com/MittenzHugg/rarezip.git",
+   "commit": "4a911ff0f183c19b303fd8587c673d9dd34f423c"
+  },
+  {
+   "path": "source/lib/rt64/src/contrib/ddspp",
+   "project": "redorav/ddspp",
+   "url": "https://github.com/redorav/ddspp.git",
+   "commit": "2bdf73882b9169ca9d7a307b24d65d6c4e196084"
+  },
+  {
+   "path": "source/lib/rt64/src/contrib/dxc",
+   "project": "rt64/dxc-bin",
+   "url": "https://github.com/rt64/dxc-bin",
+   "commit": "cc15e715ee378a4f675b335bd1071ff105873fc8"
+  },
+  {
+   "path": "source/lib/rt64/src/contrib/hlslpp",
+   "project": "redorav/hlslpp",
+   "url": "https://github.com/redorav/hlslpp",
+   "commit": "6f5274c66132e8f951c400103d897582b8f21491"
+  },
+  {
+   "path": "source/lib/rt64/src/contrib/im3d",
+   "project": "john-chapman/im3d",
+   "url": "https://github.com/john-chapman/im3d",
+   "commit": "d03941725fd0bd08c78c46e3e5b0265526e9d060"
+  },
+  {
+   "path": "source/lib/rt64/src/contrib/imgui",
+   "project": "ocornut/imgui",
+   "url": "https://github.com/ocornut/imgui",
+   "commit": "277ae93c41314ba5f4c7444f37c4319cdf07e8cf"
+  },
+  {
+   "path": "source/lib/rt64/src/contrib/implot",
+   "project": "epezent/implot",
+   "url": "https://github.com/epezent/implot",
+   "commit": "f156599faefe316f7dd20fe6c783bf87c8bb6fd9"
+  },
+  {
+   "path": "source/lib/rt64/src/contrib/mupen64plus-core",
+   "project": "mupen64plus/mupen64plus-core",
+   "url": "https://github.com/mupen64plus/mupen64plus-core",
+   "commit": "860fac3fbae94194a392c1d9857e185eda6d083e"
+  },
+  {
+   "path": "source/lib/rt64/src/contrib/mupen64plus-win32-deps",
+   "project": "mupen64plus/mupen64plus-win32-deps",
+   "url": "https://github.com/mupen64plus/mupen64plus-win32-deps",
+   "commit": "de8111fdcb89144abc16c85650ce4e21e028bfb5"
+  },
+  {
+   "path": "source/lib/rt64/src/contrib/nativefiledialog-extended",
+   "project": "AurelioB/nativefiledialog-extended",
+   "url": "https://github.com/AurelioB/nativefiledialog-extended.git",
+   "commit": "f64980da56c0ef76b4f3fa0bc16b9d084d890741"
+  },
+  {
+   "path": "source/lib/rt64/src/contrib/plume",
+   "project": "AurelioB/plume",
+   "url": "https://github.com/AurelioB/plume.git",
+   "commit": "2073b0440749f0f6333f13281fb75e6a44da7206"
+  },
+  {
+   "path": "source/lib/rt64/src/contrib/re-spirv",
+   "project": "rt64/re-spirv",
+   "url": "https://github.com/rt64/re-spirv",
+   "commit": "5d6b756ee62760f71b65d37e41a0b5a3dab90507"
+  },
+  {
+   "path": "source/lib/rt64/src/contrib/spirv-cross",
+   "project": "KhronosGroup/SPIRV-Cross",
+   "url": "https://github.com/KhronosGroup/SPIRV-Cross.git",
+   "commit": "6173e24b31f09a0c3217103a130e74c4ddec14a6"
+  },
+  {
+   "path": "source/lib/rt64/src/contrib/stb",
+   "project": "nothings/stb",
+   "url": "https://github.com/nothings/stb",
+   "commit": "ae721c50eaf761660b4f90cc590453cdb0c2acd0"
+  },
+  {
+   "path": "source/lib/rt64/src/contrib/xxHash",
+   "project": "Cyan4973/xxHash",
+   "url": "https://github.com/Cyan4973/xxHash",
+   "commit": "1864a50c9b5cf8500d8e9e61ed92aa0dd3772750"
+  },
+  {
+   "path": "source/lib/rt64/src/contrib/zstd",
+   "project": "facebook/zstd",
+   "url": "https://github.com/facebook/zstd",
+   "commit": "0ff651dd876823b99fa5c5f53292be28381aee9b"
+  },
+  {
+   "path": "source/lib/rt64/src/contrib/plume/contrib/D3D12MemoryAllocator",
+   "project": "GPUOpen-LibrariesAndSDKs/D3D12MemoryAllocator",
+   "url": "https://github.com/GPUOpen-LibrariesAndSDKs/D3D12MemoryAllocator",
+   "commit": "9ef66bc14edd10dee0de3a545b98578363552f66"
+  },
+  {
+   "path": "source/lib/rt64/src/contrib/plume/contrib/Vulkan-Headers",
+   "project": "KhronosGroup/Vulkan-Headers",
+   "url": "https://github.com/KhronosGroup/Vulkan-Headers",
+   "commit": "2fa203425eb4af9dfc6b03f97ef72b0b5bcb8350"
+  },
+  {
+   "path": "source/lib/rt64/src/contrib/plume/contrib/VulkanMemoryAllocator",
+   "project": "GPUOpen-LibrariesAndSDKs/VulkanMemoryAllocator",
+   "url": "https://github.com/GPUOpen-LibrariesAndSDKs/VulkanMemoryAllocator",
+   "commit": "29b35ea4232688c0f42cdff0c10848290760a417"
+  },
+  {
+   "path": "source/lib/rt64/src/contrib/plume/contrib/volk",
+   "project": "zeux/volk",
+   "url": "https://github.com/zeux/volk",
+   "commit": "be3dbd49bf77052665e96b6c7484af855e7e5f67"
+  },
+  {
+   "path": "source/lib/rt64/src/contrib/re-spirv/external/SPIRV-Headers",
+   "project": "KhronosGroup/SPIRV-Headers",
+   "url": "https://github.com/KhronosGroup/SPIRV-Headers",
+   "commit": "f013f08e4455bcc1f0eed8e3dd5e2009682656d9"
+  }
+ ]
+}

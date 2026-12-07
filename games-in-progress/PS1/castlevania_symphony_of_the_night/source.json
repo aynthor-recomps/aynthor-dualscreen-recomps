@@ -1,0 +1,34 @@
+{
+ "source": [
+  {
+   "path": "source",
+   "project": "pettersdark/SymphonyRecomp-DUAL",
+   "url": "https://github.com/pettersdark/SymphonyRecomp-DUAL.git",
+   "commit": "1b145efd3884e643a366c3dbca80145e8bca48f6"
+  },
+  {
+   "path": "source/RecompOne",
+   "project": "sergiomanzur/RecompOne",
+   "url": "https://github.com/sergiomanzur/RecompOne.git",
+   "commit": "275a1271415f97924dcfd38a721bc7407f6baa9a"
+  },
+  {
+   "path": "source/mods",
+   "project": "BlackLabelHQ/SymphonyRecompMods",
+   "url": "https://github.com/BlackLabelHQ/SymphonyRecompMods.git",
+   "commit": "f07889931f70819511a350b8e45e0c94f4506392"
+  },
+  {
+   "path": "source/mods/blackout",
+   "project": "BlackLabelHQ/BlackoutMod",
+   "url": "https://github.com/BlackLabelHQ/BlackoutMod.git",
+   "commit": "00aeb9eed6315058d4423a763edfd5ccc1006802"
+  },
+  {
+   "path": "source/mods/shaders",
+   "project": "BlackLabelHQ/ShaderMod",
+   "url": "https://github.com/BlackLabelHQ/ShaderMod.git",
+   "commit": "175742f36f93b36488d9ab8472415e93a10afa12"
+  }
+ ]
+}

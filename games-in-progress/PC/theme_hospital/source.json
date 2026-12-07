@@ -1,0 +1,16 @@
+{
+ "source": [
+  {
+   "path": "source",
+   "project": "mrmushrooms11/themehospitalthor",
+   "url": "https://github.com/mrmushrooms11/themehospitalthor.git",
+   "commit": "84208f1893b97657edf70a473df8cc9dda457d85"
+  },
+  {
+   "path": "source-zip",
+   "project": "mrmushrooms11/themehospitalthor",
+   "zip": "https://github.com/mrmushrooms11/themehospitalthor/releases/download/themehospitalthor/Theme_Hospital_Thor_0.22_Source.1.zip",
+   "sha256": "ee53eef7519700c8f6354a4755c2bb666c392fa7ee573526bad8926b3acc0f95"
+  }
+ ]
+}

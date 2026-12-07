@@ -1,4 +1,4 @@
-# Arquivos de jogos: nunca versionar
+# Game files: never commit
 *.iso
 *.rvz
 *.wbfs
@@ -29,7 +29,7 @@
 *.sav
 *.srm
 
-# Builds e chaves
+# Builds and keys
 *.apk
 *.aab
 *.keystore
@@ -38,16 +38,16 @@ build/
 .gradle/
 local.properties
 
-# Sistema
+# System
 .DS_Store
 ._*
 
-# Código de terceiros: só local (ver ORIGEM.md de cada jogo)
-/*/*/fonte/
-/*/*/fonte_extra/
-/*/*/fonte_zip/
+# Third-party source: local only (see each game's SOURCE.md)
+/games-*/*/*/source/
+/games-*/*/*/source-extra/
+/games-*/*/*/source-zip/
 
-# Temporários do baixar.sh e salvar.sh
-.baixando-*/
-.comparando-*/
+# Temporary folders of download.sh and save.sh
+.downloading-*/
+.comparing-*/
 __pycache__/

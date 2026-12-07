@@ -1,0 +1,16 @@
+{
+ "source": [
+  {
+   "path": "source",
+   "project": "LLCOOLT/paper-cut",
+   "url": "https://github.com/LLCOOLT/paper-cut.git",
+   "commit": "d0e47f5c5360a5450f736100d73471a00f75a175"
+  },
+  {
+   "path": "source/extern/aurora",
+   "project": "encounter/aurora",
+   "url": "https://github.com/encounter/aurora.git",
+   "commit": "51797212b9283e91cc03c273854d63b2421d8490"
+  }
+ ]
+}

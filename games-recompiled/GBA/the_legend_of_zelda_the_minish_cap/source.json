@@ -1,0 +1,16 @@
+{
+ "source": [
+  {
+   "path": "source",
+   "project": "samyost1/tmc-android",
+   "url": "https://github.com/samyost1/tmc-android.git",
+   "commit": "7dbd15b797e60c2a6d9f8517bff782b2e70c67a4"
+  },
+  {
+   "path": "source/libs/VirtuaAPU",
+   "project": "MatheoVignaud/VirtuaAPU",
+   "url": "https://github.com/MatheoVignaud/VirtuaAPU.git",
+   "commit": "6d5eb47901778a07c284e64bb4de993cf8773a9a"
+  }
+ ]
+}
