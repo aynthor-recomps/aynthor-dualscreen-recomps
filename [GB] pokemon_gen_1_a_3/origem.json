@@ -1,0 +1,16 @@
+{
+ "codigo": [
+  {
+   "pasta": "fonte",
+   "projeto": "bryanthaboi/gen1recomp",
+   "url": "https://github.com/bryanthaboi/gen1recomp.git",
+   "commit": "c394f69954a71de29491ad9fe0a37272c69bfcb0"
+  },
+  {
+   "pasta": "fonte_extra/kanto-gear",
+   "projeto": "AverageConsumer/kanto-gear",
+   "url": "https://github.com/AverageConsumer/kanto-gear.git",
+   "commit": "ba75f5ad8cf7e2bc81b8122e88ae378d5b3e581d"
+  }
+ ]
+}

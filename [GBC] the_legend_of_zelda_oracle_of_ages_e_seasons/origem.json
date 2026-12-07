@@ -1,0 +1,16 @@
+{
+ "codigo": [
+  {
+   "pasta": "fonte",
+   "projeto": "kirby-letsgo/oracles-decomp",
+   "url": "https://github.com/kirby-letsgo/oracles-decomp.git",
+   "commit": "741c3fa2cc4f814223e386b4e8617cdd039bb72d"
+  },
+  {
+   "pasta": "fonte/ref/oracles-disasm",
+   "projeto": "Drenn1/oracles-disasm",
+   "url": "https://github.com/Drenn1/oracles-disasm.git",
+   "commit": "842c5649b63f5b6fae8ffd55f80f45f86e9c10e7"
+  }
+ ]
+}

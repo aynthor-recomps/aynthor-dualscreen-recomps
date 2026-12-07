@@ -1,0 +1,34 @@
+{
+ "codigo": [
+  {
+   "pasta": "fonte",
+   "projeto": "aabrole/HuntersRecomp",
+   "url": "https://github.com/aabrole/HuntersRecomp.git",
+   "commit": "7482c7013b14b18e17864521ceb1a079c172499c"
+  },
+  {
+   "pasta": "fonte_extra/MetroidPrimeHuntersRecomp",
+   "projeto": "aabrole/MetroidPrimeHuntersRecomp",
+   "url": "https://github.com/aabrole/MetroidPrimeHuntersRecomp.git",
+   "commit": "17f46d01d2aea3e60d2af31d0b3b9010cb27da1f"
+  },
+  {
+   "pasta": "fonte_extra/ndsrecomp",
+   "projeto": "aabrole/ndsrecomp",
+   "url": "https://github.com/aabrole/ndsrecomp.git",
+   "commit": "7defcb0046e3f37b979c8767e67387e49695efb8"
+  },
+  {
+   "pasta": "fonte_extra/ndsrecomp/third_party/freebios",
+   "projeto": "mstan/freebios",
+   "url": "https://github.com/mstan/freebios.git",
+   "commit": "6d6cfb4953924e4abdaa130aedf71826a055508e"
+  },
+  {
+   "pasta": "fonte_extra/ndsrecomp/external/arm-recomp-core",
+   "projeto": "mstan/arm-recomp-core",
+   "url": "https://github.com/mstan/arm-recomp-core.git",
+   "commit": "e36f17868a62a1e921faabedefabfa2ace630dff"
+  }
+ ]
+}

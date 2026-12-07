@@ -1,0 +1,53 @@
+# Arquivos de jogos: nunca versionar
+*.iso
+*.rvz
+*.wbfs
+*.chd
+*.cue
+*.bin
+*.nds
+*.3ds
+*.cia
+*.gb
+*.gbc
+*.gba
+*.nes
+*.sfc
+*.smc
+*.n64
+*.z64
+*.v64
+*.nsp
+*.xci
+*.pkg
+*.wua
+*.wux
+*.xex
+*.exe
+*.pak
+*.love
+*.sav
+*.srm
+
+# Builds e chaves
+*.apk
+*.aab
+*.keystore
+*.jks
+build/
+.gradle/
+local.properties
+
+# Sistema
+.DS_Store
+._*
+
+# Código de terceiros: só local (ver ORIGEM.md de cada jogo)
+/*/fonte/
+/*/fonte_extra/
+/*/fonte_zip/
+
+# Temporários do baixar.sh e salvar.sh
+.baixando-*/
+.comparando-*/
+__pycache__/

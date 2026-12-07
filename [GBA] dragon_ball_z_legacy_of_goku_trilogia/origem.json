@@ -1,0 +1,172 @@
+{
+ "codigo": [
+  {
+   "pasta": "fonte",
+   "projeto": "erpiopio/LegacyTrilogy-Thor",
+   "url": "https://github.com/erpiopio/LegacyTrilogy-Thor.git",
+   "commit": "2d88cb8cdc32dfbcb6bc07451245c08318ef7f5c"
+  },
+  {
+   "pasta": "fonte_extra/BuusFury-Thor",
+   "projeto": "erpiopio/BuusFury-Thor",
+   "url": "https://github.com/erpiopio/BuusFury-Thor.git",
+   "commit": "084a31b9be2f89bb49b148663abc8b0eaf591e27"
+  },
+  {
+   "pasta": "fonte_extra/DragonBallZLegacyOfGokuI-Thor",
+   "projeto": "erpiopio/DragonBallZLegacyOfGokuI-Thor",
+   "url": "https://github.com/erpiopio/DragonBallZLegacyOfGokuI-Thor.git",
+   "commit": "879cd4d99721a472bc27c7c95edbbd5e1a1fa2cd"
+  },
+  {
+   "pasta": "fonte_extra/gbarecomp-thor",
+   "projeto": "erpiopio/gbarecomp-thor",
+   "url": "https://github.com/erpiopio/gbarecomp-thor.git",
+   "commit": "70fdecbf1c9356d5e043a3b9c5923592735ef238"
+  },
+  {
+   "pasta": "fonte_extra/Legacy-of-Goku-II-Android",
+   "projeto": "erpiopio/Legacy-of-Goku-II-Android",
+   "url": "https://github.com/erpiopio/Legacy-of-Goku-II-Android.git",
+   "commit": "2de07d1751a9143aa60bb6bab7cefc713586f440"
+  },
+  {
+   "pasta": "fonte/tools/DragonByteZ",
+   "projeto": "spicybung/DragonByteZ",
+   "url": "https://github.com/spicybung/DragonByteZ.git",
+   "commit": "b2691209fa873cc0c1d7aa9cdea7c1da4430afe4"
+  },
+  {
+   "pasta": "fonte_extra/BuusFury-Thor/gbarecomp",
+   "projeto": "erpiopio/gbarecomp-thor",
+   "url": "https://github.com/erpiopio/gbarecomp-thor.git",
+   "commit": "70fdecbf1c9356d5e043a3b9c5923592735ef238"
+  },
+  {
+   "pasta": "fonte_extra/BuusFury-Thor/recomp-ui",
+   "projeto": "novapowers0/recomp-ui",
+   "url": "https://github.com/novapowers0/recomp-ui.git",
+   "commit": "29c8c502d2c1aa327b6262b69bcefcf7437546ce"
+  },
+  {
+   "pasta": "fonte_extra/DragonBallZLegacyOfGokuI-Thor/gbarecomp",
+   "projeto": "mstan/gbarecomp",
+   "url": "https://github.com/mstan/gbarecomp.git",
+   "commit": "7b24bce5c4de9d13b2eb4644621e420c67b5afd1"
+  },
+  {
+   "pasta": "fonte_extra/DragonBallZLegacyOfGokuI-Thor/recomp-ui",
+   "projeto": "mstan/recomp-ui",
+   "url": "https://github.com/mstan/recomp-ui.git",
+   "commit": "a6151117f5cfd91565cd4d9c0155f6418c83e6d4"
+  },
+  {
+   "pasta": "fonte_extra/Legacy-of-Goku-II-Android/gbarecomp",
+   "projeto": "erpiopio/gbarecomp-thor",
+   "url": "https://github.com/erpiopio/gbarecomp-thor.git",
+   "commit": "095c0aab30754b303da24c1cc1963fc4d666b134"
+  },
+  {
+   "pasta": "fonte_extra/Legacy-of-Goku-II-Android/recomp-ui",
+   "projeto": "mstan/recomp-ui",
+   "url": "https://github.com/mstan/recomp-ui.git",
+   "commit": "56068c4b27ac88c88805d8447b2c2d617d33560a"
+  },
+  {
+   "pasta": "fonte_extra/gbarecomp-thor/external/rbengine",
+   "projeto": "RetroPortingToolKit/rbengine",
+   "url": "https://github.com/RetroPortingToolKit/rbengine.git",
+   "commit": "2a03e73693acee0fb78076ea058642c931bef12e"
+  },
+  {
+   "pasta": "fonte_extra/gbarecomp-thor/external/recomp-net",
+   "projeto": "RetroPortingToolKit/recomp-net",
+   "url": "https://github.com/RetroPortingToolKit/recomp-net.git",
+   "commit": "c58f125a3cc3468fc84012cf4eeb50cc0b62c379"
+  },
+  {
+   "pasta": "fonte_extra/gbarecomp-thor/external/arm-recomp-core",
+   "projeto": "mstan/arm-recomp-core",
+   "url": "https://github.com/mstan/arm-recomp-core.git",
+   "commit": "1f13cdfd3b437a7a3919285f381987bd43f5234a"
+  },
+  {
+   "pasta": "fonte_extra/BuusFury-Thor/gbarecomp/external/rbengine",
+   "projeto": "RetroPortingToolKit/rbengine",
+   "url": "https://github.com/RetroPortingToolKit/rbengine.git",
+   "commit": "2a03e73693acee0fb78076ea058642c931bef12e"
+  },
+  {
+   "pasta": "fonte_extra/BuusFury-Thor/gbarecomp/external/recomp-net",
+   "projeto": "RetroPortingToolKit/recomp-net",
+   "url": "https://github.com/RetroPortingToolKit/recomp-net.git",
+   "commit": "c58f125a3cc3468fc84012cf4eeb50cc0b62c379"
+  },
+  {
+   "pasta": "fonte_extra/BuusFury-Thor/gbarecomp/external/arm-recomp-core",
+   "projeto": "mstan/arm-recomp-core",
+   "url": "https://github.com/mstan/arm-recomp-core.git",
+   "commit": "1f13cdfd3b437a7a3919285f381987bd43f5234a"
+  },
+  {
+   "pasta": "fonte_extra/DragonBallZLegacyOfGokuI-Thor/gbarecomp/external/arm-recomp-core",
+   "projeto": "mstan/arm-recomp-core",
+   "url": "https://github.com/mstan/arm-recomp-core.git",
+   "commit": "61cdc51a85efe621841458d9e6c35c5357fcb2ee"
+  },
+  {
+   "pasta": "fonte_extra/DragonBallZLegacyOfGokuI-Thor/gbarecomp/external/rbengine",
+   "projeto": "RetroPortingToolKit/rbengine",
+   "url": "https://github.com/RetroPortingToolKit/rbengine.git",
+   "commit": "2a03e73693acee0fb78076ea058642c931bef12e"
+  },
+  {
+   "pasta": "fonte_extra/DragonBallZLegacyOfGokuI-Thor/gbarecomp/external/recomp-net",
+   "projeto": "RetroPortingToolKit/recomp-net",
+   "url": "https://github.com/RetroPortingToolKit/recomp-net.git",
+   "commit": "8c76fb643339144a3a84d5ba8f5defe6250dcd26"
+  },
+  {
+   "pasta": "fonte_extra/Legacy-of-Goku-II-Android/gbarecomp/external/rbengine",
+   "projeto": "RetroPortingToolKit/rbengine",
+   "url": "https://github.com/RetroPortingToolKit/rbengine.git",
+   "commit": "2a03e73693acee0fb78076ea058642c931bef12e"
+  },
+  {
+   "pasta": "fonte_extra/Legacy-of-Goku-II-Android/gbarecomp/external/recomp-net",
+   "projeto": "RetroPortingToolKit/recomp-net",
+   "url": "https://github.com/RetroPortingToolKit/recomp-net.git",
+   "commit": "8c76fb643339144a3a84d5ba8f5defe6250dcd26"
+  },
+  {
+   "pasta": "fonte_extra/Legacy-of-Goku-II-Android/gbarecomp/external/arm-recomp-core",
+   "projeto": "mstan/arm-recomp-core",
+   "url": "https://github.com/mstan/arm-recomp-core.git",
+   "commit": "63dd32dd210a8bf18bbd11933393a7b87f9b3bf6"
+  },
+  {
+   "pasta": "fonte_extra/gbarecomp-thor/platform/android/third_party/SDL",
+   "projeto": "mstan/SDL",
+   "url": "https://github.com/mstan/SDL.git",
+   "commit": "8e28503b164d4353262ed5abf102c25fa838e4f8"
+  },
+  {
+   "pasta": "fonte_extra/BuusFury-Thor/gbarecomp/platform/android/third_party/SDL",
+   "projeto": "mstan/SDL",
+   "url": "https://github.com/mstan/SDL.git",
+   "commit": "8e28503b164d4353262ed5abf102c25fa838e4f8"
+  },
+  {
+   "pasta": "fonte_extra/DragonBallZLegacyOfGokuI-Thor/gbarecomp/platform/android/third_party/SDL",
+   "projeto": "mstan/SDL",
+   "url": "https://github.com/mstan/SDL.git",
+   "commit": "8e28503b164d4353262ed5abf102c25fa838e4f8"
+  },
+  {
+   "pasta": "fonte_extra/Legacy-of-Goku-II-Android/gbarecomp/platform/android/third_party/SDL",
+   "projeto": "mstan/SDL",
+   "url": "https://github.com/mstan/SDL.git",
+   "commit": "8e28503b164d4353262ed5abf102c25fa838e4f8"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "codigo": [
+  {
+   "pasta": "fonte",
+   "projeto": "hung-eggie-do-covergo/wildermyth-android",
+   "url": "https://github.com/hung-eggie-do-covergo/wildermyth-android.git",
+   "commit": "6f1acbd7cd2cebceec17d938828b92687cf9fdd1"
+  },
+  {
+   "pasta": "fonte/amethyst",
+   "projeto": "hung-eggie-do-covergo/amethyst-wildermyth",
+   "url": "https://github.com/hung-eggie-do-covergo/amethyst-wildermyth.git",
+   "commit": "026c8d8072afad32c2020f49f7c218c6b6cdfdc3"
+  },
+  {
+   "pasta": "fonte/amethyst/MioLibPatcher",
+   "projeto": "AngelAuraMC/MioLibPatcher",
+   "url": "https://github.com/AngelAuraMC/MioLibPatcher.git",
+   "commit": "9a1f807f2b8e7abfd921a3ed5a69e23ed6540b0c"
+  },
+  {
+   "pasta": "fonte/amethyst/androidnsbypass",
+   "projeto": "alexytomi/androidnsbypass",
+   "url": "https://github.com/alexytomi/androidnsbypass.git",
+   "commit": "9f57982abf007aacc45becfc9328ae06fa6bbe3b"
+  }
+ ]
+}

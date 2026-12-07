@@ -1,0 +1,16 @@
+{
+ "codigo": [
+  {
+   "pasta": "fonte",
+   "projeto": "mrmushrooms11/FTLDS",
+   "url": "https://github.com/mrmushrooms11/FTLDS.git",
+   "commit": "52aca03cad3be0a45c3991925482e66057f68089"
+  },
+  {
+   "pasta": "fonte_zip",
+   "projeto": "mrmushrooms11/FTLDS",
+   "zip": "https://github.com/mrmushrooms11/FTLDS/releases/download/v0.24/FTL_Thor_0.24_Source.zip",
+   "sha256": "b37bde81cccb2711d7220d7a42c9bfeee5e1b556e88051f14f0c2176a69bf7cc"
+  }
+ ]
+}

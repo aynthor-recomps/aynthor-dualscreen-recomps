@@ -1,0 +1,22 @@
+{
+ "codigo": [
+  {
+   "pasta": "fonte",
+   "projeto": "Dizax-git/Shipwright-Android-Dual-Screen-Bleeding-Edge",
+   "url": "https://github.com/Dizax-git/Shipwright-Android-Dual-Screen-Bleeding-Edge.git",
+   "commit": "d76f5aad2b746fe2c633bfbd8180290dafa6e612"
+  },
+  {
+   "pasta": "fonte/libultraship",
+   "projeto": "kenix3/libultraship",
+   "url": "https://github.com/kenix3/libultraship.git",
+   "commit": "57e6d409ae5c6eadac45ba5ead1c090822fc7c39"
+  },
+  {
+   "pasta": "fonte/torch",
+   "projeto": "HarbourMasters/Torch",
+   "url": "https://github.com/HarbourMasters/Torch.git",
+   "commit": "2ab12fe9660aec04e02ee89fe81baed304a1a1d6"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "codigo": [
+  {
+   "pasta": "fonte",
+   "projeto": "harmssi/thor-heroes3",
+   "url": "https://github.com/harmssi/thor-heroes3.git",
+   "commit": "12efa09068c8f85a39cfc85e3882237cfa9ca355"
+  },
+  {
+   "pasta": "fonte/dependencies",
+   "projeto": "vcmi/vcmi-dependencies",
+   "url": "https://github.com/vcmi/vcmi-dependencies.git",
+   "commit": "2e1924490c80547a8f85ed88aca29223057e832b"
+  },
+  {
+   "pasta": "fonte/AI/FuzzyLite",
+   "projeto": "fuzzylite/fuzzylite",
+   "url": "https://github.com/fuzzylite/fuzzylite.git",
+   "commit": "13b3122f5c353c0389ed4e66041d548c44ec9df6"
+  },
+  {
+   "pasta": "fonte/launcher/lib/innoextract",
+   "projeto": "vcmi/innoextract",
+   "url": "https://github.com/vcmi/innoextract.git",
+   "commit": "96e9566a35fb51ebf13ffbdadfd49a93c1ae5c1a"
+  }
+ ]
+}

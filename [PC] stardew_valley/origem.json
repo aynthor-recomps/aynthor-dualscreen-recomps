@@ -1,0 +1,16 @@
+{
+ "codigo": [
+  {
+   "pasta": "fonte",
+   "projeto": "Ekyso/Cinderbox",
+   "url": "https://github.com/Ekyso/Cinderbox.git",
+   "commit": "8ce244e67be8e666a4cad1c027ab520cbdf918bc"
+  },
+  {
+   "pasta": "fonte_extra/stardew-thor-dual-screen",
+   "projeto": "hung-eggie-do-covergo/stardew-thor-dual-screen",
+   "url": "https://github.com/hung-eggie-do-covergo/stardew-thor-dual-screen.git",
+   "commit": "15f05b63d3ca852f3729e20de67fc7446bfac112"
+  }
+ ]
+}

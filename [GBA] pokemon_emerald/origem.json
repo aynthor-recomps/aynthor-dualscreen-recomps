@@ -1,0 +1,16 @@
+{
+ "codigo": [
+  {
+   "pasta": "fonte",
+   "projeto": "Goldoire/pokeemerald-dualscreen",
+   "url": "https://github.com/Goldoire/pokeemerald-dualscreen.git",
+   "commit": "c05c7ecca273d7f64734a73ef4e0e4e2e10734a7"
+  },
+  {
+   "pasta": "fonte/android/SDL2",
+   "projeto": "libsdl-org/SDL",
+   "url": "https://github.com/libsdl-org/SDL.git",
+   "commit": "9519b9916cd29a14587af0507292f2bd31dd5752"
+  }
+ ]
+}

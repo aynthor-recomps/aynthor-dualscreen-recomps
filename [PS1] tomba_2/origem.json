@@ -1,0 +1,28 @@
+{
+ "codigo": [
+  {
+   "pasta": "fonte",
+   "projeto": "igawa6/Tomba2RecompDS",
+   "url": "https://github.com/igawa6/Tomba2RecompDS.git",
+   "commit": "bc5b8561e655bd32a6c2c3f6753cc2d47df83014"
+  },
+  {
+   "pasta": "fonte/recomp-ui",
+   "projeto": "mstan/recomp-ui",
+   "url": "https://github.com/mstan/recomp-ui.git",
+   "commit": "655d77d5858aa677f88e7b19cd70460773a17476"
+  },
+  {
+   "pasta": "fonte/psxrecomp-v4/lib/recomp-net",
+   "projeto": "TechnicallyComputers/recomp-net",
+   "url": "https://github.com/TechnicallyComputers/recomp-net.git",
+   "commit": "0d04fc8bbcd6e977931744cc560aca2054ed454e"
+  },
+  {
+   "pasta": "fonte/psxrecomp-v4/lib/retcomm-rbengine",
+   "projeto": "TechnicallyComputers/retcomm-rbengine",
+   "url": "https://github.com/TechnicallyComputers/retcomm-rbengine.git",
+   "commit": "ebd94a4729abe2c0615070cef3ffe05b3f9ebf28"
+  }
+ ]
+}
