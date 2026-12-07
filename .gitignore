@@ -43,9 +43,9 @@ local.properties
 ._*
 
 # Código de terceiros: só local (ver ORIGEM.md de cada jogo)
-/*/fonte/
-/*/fonte_extra/
-/*/fonte_zip/
+/*/*/fonte/
+/*/*/fonte_extra/
+/*/*/fonte_zip/
 
 # Temporários do baixar.sh e salvar.sh
 .baixando-*/

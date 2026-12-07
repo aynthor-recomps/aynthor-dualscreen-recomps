@@ -187,7 +187,8 @@ def salvar(jogo):
 
 
 def jogos():
-    return sorted(x for x in os.listdir(RAIZ) if x.startswith('[') and os.path.exists(os.path.join(RAIZ, x, 'origem.json')))
+    return sorted('%s/%s' % (c, x) for c in os.listdir(RAIZ) if re.fullmatch('[A-Z0-9]+', c) and os.path.isdir(os.path.join(RAIZ, c))
+                  for x in os.listdir(os.path.join(RAIZ, c)) if os.path.exists(os.path.join(RAIZ, c, x, 'origem.json')))
 
 
 def main():
@@ -202,13 +203,13 @@ def main():
     elif a.jogo:
         alvo = []
         for x in a.jogo:
-            x = x.rstrip('/').split('/')[-1]
-            c = [x] if x in J else [j for j in J if x.lower() in j.lower()]
+            x = '/'.join(x.rstrip('/').split('/')[-2:])
+            c = [j for j in J if x in (j, j.split('/')[1])] or [j for j in J if x.lower() in j.lower()]
             if len(c) != 1:
                 raise Erro(('"%s" não encontrado ou sem código publicado.' % x) if not c else '"%s" serve para vários:\n  %s' % (x, '\n  '.join(c)))
             alvo += c
     else:
-        print('Uso: ./%s.sh "[PS1] tomba_2"   (ou só parte do nome: tomba)\n\nJogos:' % a.acao)
+        print('Uso: ./%s.sh "PS1/tomba_2"   (ou só parte do nome: tomba)\n\nJogos:' % a.acao)
         for j in J:
             print('  ' + j + ('   (baixado)' if any(os.path.isdir(os.path.join(RAIZ, j, p)) for p in PASTAS) else ''))
         return 0
