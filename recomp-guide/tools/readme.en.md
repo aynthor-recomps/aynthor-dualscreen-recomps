@@ -40,7 +40,7 @@ Finished and stable, according to their authors.
 
 ## 🚧 In progress
 
-Native games that are not 100% yet. 🟡 **Almost ready:** made for the Thor, still alpha, beta or an early version. 🔵 **Needs Thor work:** runs on two screens, but was not made for the Thor, or comes in two pieces. 🟣 **Being made by us:** our own port, not playable yet.
+Native games that are not 100% yet. 🟡 **Almost ready:** made for the Thor, still alpha, beta or an early version. 🔵 **Needs Thor work:** runs on two screens, but was not made for the Thor, or comes in two pieces. 🟣 **Being made by us:** our own port, not on Android yet.
 
 {{WIP}}
 

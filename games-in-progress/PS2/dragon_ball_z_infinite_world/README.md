@@ -4,12 +4,12 @@
 
 🟣 **Being made by us** · PlayStation 2
 
-On macOS first, then on Android for the two screens of the AYN Thor. Not playable yet.
+On macOS first, then on Android for the two screens of the AYN Thor. Fights already run on macOS.
 
 | | |
 |---|---|
 | How it runs | Static recompilation, based on the PS Vita port |
-| Bottom screen | Health, ki and fatigue of both players, and touch options |
+| Bottom screen | Fighters, skills, combos, pause and touch options |
 | Download | Not yet |
 | Source code | [aynthor-recomps/dragon-ball-z-infinite-world](https://github.com/aynthor-recomps/dragon-ball-z-infinite-world) |
 

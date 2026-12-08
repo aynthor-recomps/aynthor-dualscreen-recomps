@@ -42,7 +42,7 @@ Terminados e estáveis, segundo os autores.
 
 ## 🚧 Em andamento
 
-Jogos nativos que ainda não estão 100%. 🟡 **Quase pronto:** feito para o Thor, mas em alpha, beta ou versão inicial. 🔵 **Falta adaptar:** roda em duas telas, mas não foi feito para o Thor ou vem em duas peças. 🟣 **Feito por nós:** nosso próprio port, ainda não dá para jogar.
+Jogos nativos que ainda não estão 100%. 🟡 **Quase pronto:** feito para o Thor, mas em alpha, beta ou versão inicial. 🔵 **Falta adaptar:** roda em duas telas, mas não foi feito para o Thor ou vem em duas peças. 🟣 **Feito por nós:** nosso próprio port, ainda sem versão de Android.
 
 {{WIP}}
 
