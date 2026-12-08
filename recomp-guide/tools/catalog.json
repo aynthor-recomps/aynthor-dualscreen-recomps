@@ -1023,10 +1023,10 @@
    "folder": "dragon_ball_z_infinite_world",
    "name": "Dragon Ball Z: Infinite World",
    "repo": "aynthor-recomps/dragon-ball-z-infinite-world",
-   "bottom": "Fighters, skills, combos, pause and touch options",
-   "note": "Our port, fights already run on macOS; Android next",
-   "bottom_pt": "Lutadores, golpes, combos, pausa e opções por toque",
-   "note_pt": "Nosso port, as lutas já rodam no macOS; falta o Android"
+   "bottom": "Pause, cheats, skills and combos",
+   "note": "Our port, runs on macOS and on a virtual Thor; not tested on a real one",
+   "bottom_pt": "Pausa, hacks, golpes e combos",
+   "note_pt": "Nosso port, roda no macOS e em um Thor virtual; falta testar em um de verdade"
   }
  ],
  "watchlist": {

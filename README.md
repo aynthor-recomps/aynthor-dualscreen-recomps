@@ -79,7 +79,7 @@ Finished and stable, according to their authors.
 
 ## 🚧 In progress
 
-Native games that are not 100% yet. 🟡 **Almost ready:** made for the Thor, still alpha, beta or an early version. 🔵 **Needs Thor work:** runs on two screens, but was not made for the Thor, or comes in two pieces. 🟣 **Being made by us:** our own port, not on Android yet.
+Native games that are not 100% yet. 🟡 **Almost ready:** made for the Thor, still alpha, beta or an early version. 🔵 **Needs Thor work:** runs on two screens, but was not made for the Thor, or comes in two pieces. 🟣 **Being made by us:** our own port, not tested on a real Thor yet.
 
 |  | Console | Game | On the bottom screen | Good to know | Download | Made by |
 |:-:|:--|:--|:--|:--|:--|:--|
@@ -105,7 +105,7 @@ Native games that are not 100% yet. 🟡 **Almost ready:** made for the Thor, st
 | 🔵 | PlayStation | **[Castlevania: Symphony of the Night](games-in-progress/PS1/castlevania_symphony_of_the_night/README.md)** | Map, equipment and relics | Experimental | [⬇️ v0.22](https://github.com/pettersdark/SymphonyRecomp-DUAL/releases) · 42 MB | [pettersdark](https://github.com/pettersdark/SymphonyRecomp-DUAL) |
 | 🟡 | PlayStation 2 | **[Ratchet and Clank](games-in-progress/PS2/ratchet_and_clank/README.md)** | Maps, menus, weapons and quick select | Beta; the Thor is the only tested device | [⬇️ v1.1](https://github.com/HighDrexler/rerac-Android-APK-and-Ayn-Thor-Dual-Screen-Mod-Beta-/releases) · 243 MB | [HighDrexler](https://github.com/HighDrexler/rerac-Android-APK-and-Ayn-Thor-Dual-Screen-Mod-Beta-) |
 | 🟡 | PlayStation 2 | **[Road Trip Adventure](games-in-progress/PS2/road_trip_adventure/README.md)** | Map, notebook, radio and lap times | Developed on the Thor | [⬇️ v0.2.3](https://github.com/silentsudin/RoadTripAdventure-recomp/releases) · 50 MB | [silentsudin](https://github.com/silentsudin/RoadTripAdventure-recomp) |
-| 🟣 | PlayStation 2 | **[Dragon Ball Z: Infinite World](games-in-progress/PS2/dragon_ball_z_infinite_world/README.md)** | Fighters, skills, combos, pause and touch options | Our port, fights already run on macOS; Android next | Not yet | [aynthor-recomps](https://github.com/aynthor-recomps/dragon-ball-z-infinite-world) |
+| 🟣 | PlayStation 2 | **[Dragon Ball Z: Infinite World](games-in-progress/PS2/dragon_ball_z_infinite_world/README.md)** | Pause, cheats, skills and combos | Our port, runs on macOS and on a virtual Thor; not tested on a real one | Not yet | [aynthor-recomps](https://github.com/aynthor-recomps/dragon-ball-z-infinite-world) |
 | 🟡 | PlayStation 4 | **[Bloodborne](games-in-progress/PS4/bloodborne/README.md)** | Map with position, lamps and items | Experimental, says the author; the emerytech fork is a Thor edition | [⬇️ android-2.4.1](https://github.com/ducvd89/Bloodborne-Android/releases) · 58 MB | [ducvd89](https://github.com/ducvd89/Bloodborne-Android) |
 | 🟡 | PlayStation 4 | **[P.T. (Silent Hills)](games-in-progress/PS4/pt_silent_hills/README.md)** | Clock and subtitles | Experimental; made on the Thor Max | [⬇️ android-v0.2.6](https://github.com/StoneColdOS/pt-pc/releases) · 82 MB | [StoneColdOS](https://github.com/StoneColdOS/pt-pc) |
 | 🟡 | Xbox | **[Fight Night Round 3](games-in-progress/XBOX/fight_night_round_3/README.md)** | Clock, health, damage, judges and touch corner work | Alpha | [⬇️ v84.5.0](https://github.com/Oxide-Shift/FightNight3OGX/releases) · 104 MB | [Oxide-Shift](https://github.com/Oxide-Shift/FightNight3OGX) |

@@ -111,6 +111,6 @@ for g in GAMES:
 write('README.md', fill('readme.en.md', EN, 'en'))
 write('README.pt-BR.md', fill('readme.pt.md', PT, 'pt'))
 write('games-recompiled/README.md', library(READY, '🟢 Ready to play', 'Native Android games, finished and stable **according to their authors**, that use both Thor screens. Bring your own copy of the game.', 'games-recompiled', False))
-write('games-in-progress/README.md', library(WIP, '🚧 In progress', 'Native games that are not 100% yet.\n\n| | Status | Meaning |\n|:-:|:--|:--|\n| 🟡 | Almost ready | Made for the Thor, still alpha, beta or an early version |\n| 🔵 | Needs Thor work | Runs on two screens, but was not made for the Thor, or comes in two pieces |\n| 🟣 | Being made by us | Our own port, not on Android yet |\n\nLooking for games with no native port yet? See the [watchlist](WATCHLIST.md).', 'games-in-progress', True))
+write('games-in-progress/README.md', library(WIP, '🚧 In progress', 'Native games that are not 100% yet.\n\n| | Status | Meaning |\n|:-:|:--|:--|\n| 🟡 | Almost ready | Made for the Thor, still alpha, beta or an early version |\n| 🔵 | Needs Thor work | Runs on two screens, but was not made for the Thor, or comes in two pieces |\n| 🟣 | Being made by us | Our own port, not tested on a real Thor yet |\n\nLooking for games with no native port yet? See the [watchlist](WATCHLIST.md).', 'games-in-progress', True))
 write('games-in-progress/WATCHLIST.md', watchlist())
 print('%d ready, %d in progress, %d on the watchlist' % (len(READY), len(WIP), NW['all']))

@@ -8,7 +8,7 @@ Native games that are not 100% yet.
 |:-:|:--|:--|
 | 🟡 | Almost ready | Made for the Thor, still alpha, beta or an early version |
 | 🔵 | Needs Thor work | Runs on two screens, but was not made for the Thor, or comes in two pieces |
-| 🟣 | Being made by us | Our own port, not on Android yet |
+| 🟣 | Being made by us | Our own port, not tested on a real Thor yet |
 
 Looking for games with no native port yet? See the [watchlist](WATCHLIST.md).
 
@@ -95,7 +95,7 @@ Looking for games with no native port yet? See the [watchlist](WATCHLIST.md).
 |:-:|:--|:--|:--|:--|:--|
 | 🟡 | **[Ratchet and Clank](PS2/ratchet_and_clank/README.md)** | Maps, menus, weapons and quick select | Beta; the Thor is the only tested device | [⬇️ v1.1](https://github.com/HighDrexler/rerac-Android-APK-and-Ayn-Thor-Dual-Screen-Mod-Beta-/releases) · 243 MB | [HighDrexler](https://github.com/HighDrexler/rerac-Android-APK-and-Ayn-Thor-Dual-Screen-Mod-Beta-) |
 | 🟡 | **[Road Trip Adventure](PS2/road_trip_adventure/README.md)** | Map, notebook, radio and lap times | Developed on the Thor | [⬇️ v0.2.3](https://github.com/silentsudin/RoadTripAdventure-recomp/releases) · 50 MB | [silentsudin](https://github.com/silentsudin/RoadTripAdventure-recomp) |
-| 🟣 | **[Dragon Ball Z: Infinite World](PS2/dragon_ball_z_infinite_world/README.md)** | Fighters, skills, combos, pause and touch options | Our port, fights already run on macOS; Android next | Not yet | [aynthor-recomps](https://github.com/aynthor-recomps/dragon-ball-z-infinite-world) |
+| 🟣 | **[Dragon Ball Z: Infinite World](PS2/dragon_ball_z_infinite_world/README.md)** | Pause, cheats, skills and combos | Our port, runs on macOS and on a virtual Thor; not tested on a real one | Not yet | [aynthor-recomps](https://github.com/aynthor-recomps/dragon-ball-z-infinite-world) |
 
 ## PlayStation 4
 
