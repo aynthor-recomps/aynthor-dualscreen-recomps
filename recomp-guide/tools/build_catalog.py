@@ -11,9 +11,9 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 DATA = json.load(open(os.path.join(HERE, 'catalog.json'), encoding='utf8'))
 CONSOLES = DATA['consoles']          # display order
 ORDER = list(CONSOLES)
-ICON = {'ready': '🟢', 'almost': '🟡', 'adapt': '🔵'}
-RANK = {'ready': 0, 'almost': 1, 'adapt': 2}
-LIB = {'ready': 'games-recompiled', 'almost': 'games-in-progress', 'adapt': 'games-in-progress'}
+ICON = {'ready': '🟢', 'almost': '🟡', 'adapt': '🔵', 'ours': '🟣'}
+RANK = {'ready': 0, 'almost': 1, 'adapt': 2, 'ours': 3}
+LIB = {'ready': 'games-recompiled', 'almost': 'games-in-progress', 'adapt': 'games-in-progress', 'ours': 'games-in-progress'}
 GAMES = sorted(DATA['games'], key=lambda g: (ORDER.index(g['console']), RANK[g['status']], g['name'].lower().replace('the ', '', 1) if g['name'].startswith('The ') else g['name'].lower()))
 READY = [g for g in GAMES if g['status'] == 'ready']
 WIP = [g for g in GAMES if g['status'] != 'ready']
@@ -28,6 +28,8 @@ def path(g, base=''):
 
 
 def apk(g, t):
+    if g['status'] == 'ours' and not g.get('release'):
+        return t['notyet']
     u = 'https://github.com/%s/releases' % g['repo']
     if not g.get('release'):
         return '[%s](%s)' % (t['build'], u)
@@ -66,8 +68,8 @@ def anchor(n):
     return n.lower().replace(' ', '-')
 
 
-EN = dict(console='Console', game='Game', bottom='On the bottom screen', know='Good to know', dl='Download', by='Made by', build='Build it on a PC', ready='Ready', wip='In progress', total='Total')
-PT = dict(console='Console', game='Jogo', bottom='Na tela de baixo', know='Bom saber', dl='Baixar', by='Feito por', build='Montar no PC', ready='Prontos', wip='Em andamento', total='Total')
+EN = dict(console='Console', game='Game', bottom='On the bottom screen', know='Good to know', dl='Download', by='Made by', build='Build it on a PC', notyet='Not yet', ready='Ready', wip='In progress', total='Total')
+PT = dict(console='Console', game='Jogo', bottom='Na tela de baixo', know='Bom saber', dl='Baixar', by='Feito por', build='Montar no PC', notyet='Ainda não', ready='Prontos', wip='Em andamento', total='Total')
 
 
 def library(games, title, intro, name, status):
@@ -109,6 +111,6 @@ for g in GAMES:
 write('README.md', fill('readme.en.md', EN, 'en'))
 write('README.pt-BR.md', fill('readme.pt.md', PT, 'pt'))
 write('games-recompiled/README.md', library(READY, '🟢 Ready to play', 'Native Android games, finished and stable **according to their authors**, that use both Thor screens. Bring your own copy of the game.', 'games-recompiled', False))
-write('games-in-progress/README.md', library(WIP, '🚧 In progress', 'Native games that are not 100% yet.\n\n| | Status | Meaning |\n|:-:|:--|:--|\n| 🟡 | Almost ready | Made for the Thor, still alpha, beta or an early version |\n| 🔵 | Needs Thor work | Runs on two screens, but was not made for the Thor, or comes in two pieces |\n\nLooking for games with no native port yet? See the [watchlist](WATCHLIST.md).', 'games-in-progress', True))
+write('games-in-progress/README.md', library(WIP, '🚧 In progress', 'Native games that are not 100% yet.\n\n| | Status | Meaning |\n|:-:|:--|:--|\n| 🟡 | Almost ready | Made for the Thor, still alpha, beta or an early version |\n| 🔵 | Needs Thor work | Runs on two screens, but was not made for the Thor, or comes in two pieces |\n| 🟣 | Being made by us | Our own port, not playable yet |\n\nLooking for games with no native port yet? See the [watchlist](WATCHLIST.md).', 'games-in-progress', True))
 write('games-in-progress/WATCHLIST.md', watchlist())
 print('%d ready, %d in progress, %d on the watchlist' % (len(READY), len(WIP), NW['all']))

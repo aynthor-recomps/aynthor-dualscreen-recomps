@@ -51,3 +51,6 @@ local.properties
 .downloading-*/
 .comparing-*/
 __pycache__/
+
+# Our own ports: each has its own repository
+/ports/

@@ -4,13 +4,17 @@
 
 **Jogos nativos de Android que usam as duas telas. Sem emulador.**
 
-[![Prontos](https://img.shields.io/badge/prontos-19-2EA043?style=for-the-badge)](#-prontos-para-jogar) [![Em andamento](https://img.shields.io/badge/em_andamento-57-D29922?style=for-the-badge)](#-em-andamento) [![Em observação](https://img.shields.io/badge/em_observação-67-6E7781?style=for-the-badge)](games-in-progress/WATCHLIST.md)
+[![Prontos](https://img.shields.io/badge/prontos-19-2EA043?style=for-the-badge)](#-prontos-para-jogar) [![Em andamento](https://img.shields.io/badge/em_andamento-58-D29922?style=for-the-badge)](#-em-andamento) [![Em observação](https://img.shields.io/badge/em_observação-67-6E7781?style=for-the-badge)](games-in-progress/WATCHLIST.md)
 
 [English](README.md) · **Português**
 
 </div>
 
 As outras páginas estão em inglês.
+
+## 🎯 Objetivo
+
+Ter recompilações nativas funcionando **primeiro no macOS** (para testar no computador) e **depois no Android, nas duas telas do AYN Thor**. Este acervo reúne os ports que já existem; os nossos ficam em [aynthor-recomps](https://github.com/aynthor-recomps).
 
 ## 🧭 Por onde ir
 
@@ -38,13 +42,13 @@ Clique em um número para ver os jogos.
 | **Wii U** | — | [1](games-in-progress/README.md#wii-u) |
 | **Nintendo Switch** | — | [2](games-in-progress/README.md#nintendo-switch) |
 | **PlayStation** | — | [3](games-in-progress/README.md#playstation) |
-| **PlayStation 2** | — | [2](games-in-progress/README.md#playstation-2) |
+| **PlayStation 2** | — | [3](games-in-progress/README.md#playstation-2) |
 | **PlayStation 4** | — | [2](games-in-progress/README.md#playstation-4) |
 | **Xbox** | — | [2](games-in-progress/README.md#xbox) |
 | **Xbox 360** | [1](games-recompiled/README.md#xbox-360) | [4](games-in-progress/README.md#xbox-360) |
 | **PC** | [15](games-recompiled/README.md#pc) | [23](games-in-progress/README.md#pc) |
 | **Android** | — | [4](games-in-progress/README.md#android) |
-| **Total** | **19** | **57** |
+| **Total** | **19** | **58** |
 
 > [!NOTE]
 > A situação vem do que cada autor publicou, conferido em 07/12/2026. Ainda não testamos os jogos em um Thor.
@@ -77,7 +81,7 @@ Terminados e estáveis, segundo os autores.
 
 ## 🚧 Em andamento
 
-Jogos nativos que ainda não estão 100%. 🟡 **Quase pronto:** feito para o Thor, mas em alpha, beta ou versão inicial. 🔵 **Falta adaptar:** roda em duas telas, mas não foi feito para o Thor ou vem em duas peças.
+Jogos nativos que ainda não estão 100%. 🟡 **Quase pronto:** feito para o Thor, mas em alpha, beta ou versão inicial. 🔵 **Falta adaptar:** roda em duas telas, mas não foi feito para o Thor ou vem em duas peças. 🟣 **Feito por nós:** nosso próprio port, ainda não dá para jogar.
 
 |  | Console | Jogo | Na tela de baixo | Bom saber | Baixar | Feito por |
 |:-:|:--|:--|:--|:--|:--|:--|
@@ -103,6 +107,7 @@ Jogos nativos que ainda não estão 100%. 🟡 **Quase pronto:** feito para o Th
 | 🔵 | PlayStation | **[Castlevania: Symphony of the Night](games-in-progress/PS1/castlevania_symphony_of_the_night/README.md)** | Mapa, equipamento e relíquias | Experimental; sem licença publicada | [⬇️ v0.22](https://github.com/pettersdark/SymphonyRecomp-DUAL/releases) · 42 MB | [pettersdark](https://github.com/pettersdark/SymphonyRecomp-DUAL) |
 | 🟡 | PlayStation 2 | **[Ratchet and Clank](games-in-progress/PS2/ratchet_and_clank/README.md)** | Mapas, menus, armas e seleção rápida | Beta; Thor é o único aparelho testado. O GAFT o lista como emulador, mas o ReRAC é reescrita | [⬇️ v1.1](https://github.com/HighDrexler/rerac-Android-APK-and-Ayn-Thor-Dual-Screen-Mod-Beta-/releases) · 243 MB | [HighDrexler](https://github.com/HighDrexler/rerac-Android-APK-and-Ayn-Thor-Dual-Screen-Mod-Beta-) |
 | 🟡 | PlayStation 2 | **[Road Trip Adventure](games-in-progress/PS2/road_trip_adventure/README.md)** | Mapa, caderno, rádio e tempos de volta | Desenvolvido no Thor | [⬇️ v0.2.3](https://github.com/silentsudin/RoadTripAdventure-recomp/releases) · 50 MB | [silentsudin](https://github.com/silentsudin/RoadTripAdventure-recomp) |
+| 🟣 | PlayStation 2 | **[Dragon Ball Z: Infinite World](games-in-progress/PS2/dragon_ball_z_infinite_world/README.md)** | Vida, ki e cansaço dos dois jogadores, e opções por toque | Nosso port, primeiro no macOS; ainda não dá para jogar | Ainda não | [aynthor-recomps](https://github.com/aynthor-recomps/dragon-ball-z-infinite-world) |
 | 🟡 | PlayStation 4 | **[Bloodborne](games-in-progress/PS4/bloodborne/README.md)** | Mapa com posição, lâmpadas e itens | O autor declara experimental; o fork emerytech é uma edição Thor | [⬇️ android-2.4.1](https://github.com/ducvd89/Bloodborne-Android/releases) · 58 MB | [ducvd89](https://github.com/ducvd89/Bloodborne-Android) |
 | 🟡 | PlayStation 4 | **[P.T. (Silent Hills)](games-in-progress/PS4/pt_silent_hills/README.md)** | Relógio e legendas | Experimental; feito no Thor Max | [⬇️ android-v0.2.6](https://github.com/StoneColdOS/pt-pc/releases) · 82 MB | [StoneColdOS](https://github.com/StoneColdOS/pt-pc) |
 | 🟡 | Xbox | **[Fight Night Round 3](games-in-progress/XBOX/fight_night_round_3/README.md)** | Relógio, vida, dano, juízes e cuidados por toque | Alpha; sem licença publicada | [⬇️ v84.5.0](https://github.com/Oxide-Shift/FightNight3OGX/releases) · 104 MB | [Oxide-Shift](https://github.com/Oxide-Shift/FightNight3OGX) |
@@ -151,6 +156,7 @@ Jogos nativos que ainda não estão 100%. 🟡 **Quase pronto:** feito para o Th
 games-recompiled/      🟢 jogos prontos, por console
 games-in-progress/     🚧 jogos que ainda não estão 100%, por console
 recomp-guide/          🛠️ como criar novos jogos de duas telas
+ports/                 🟣 nossos ports, cada um em seu repositório (não ficam aqui)
 download.sh            baixa o código de um jogo
 prepare-build.sh       copia para uma pasta onde dá para compilar
 save.sh                guarda as nossas mudanças em um jogo

@@ -12,6 +12,10 @@
 
 As outras páginas estão em inglês.
 
+## 🎯 Objetivo
+
+Ter recompilações nativas funcionando **primeiro no macOS** (para testar no computador) e **depois no Android, nas duas telas do AYN Thor**. Este acervo reúne os ports que já existem; os nossos ficam em [aynthor-recomps](https://github.com/aynthor-recomps).
+
 ## 🧭 Por onde ir
 
 | Eu quero… | Vá para |
@@ -38,7 +42,7 @@ Terminados e estáveis, segundo os autores.
 
 ## 🚧 Em andamento
 
-Jogos nativos que ainda não estão 100%. 🟡 **Quase pronto:** feito para o Thor, mas em alpha, beta ou versão inicial. 🔵 **Falta adaptar:** roda em duas telas, mas não foi feito para o Thor ou vem em duas peças.
+Jogos nativos que ainda não estão 100%. 🟡 **Quase pronto:** feito para o Thor, mas em alpha, beta ou versão inicial. 🔵 **Falta adaptar:** roda em duas telas, mas não foi feito para o Thor ou vem em duas peças. 🟣 **Feito por nós:** nosso próprio port, ainda não dá para jogar.
 
 {{WIP}}
 
@@ -54,6 +58,7 @@ Jogos nativos que ainda não estão 100%. 🟡 **Quase pronto:** feito para o Th
 games-recompiled/      🟢 jogos prontos, por console
 games-in-progress/     🚧 jogos que ainda não estão 100%, por console
 recomp-guide/          🛠️ como criar novos jogos de duas telas
+ports/                 🟣 nossos ports, cada um em seu repositório (não ficam aqui)
 download.sh            baixa o código de um jogo
 prepare-build.sh       copia para uma pasta onde dá para compilar
 save.sh                guarda as nossas mudanças em um jogo

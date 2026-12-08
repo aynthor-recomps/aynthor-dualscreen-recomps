@@ -1016,6 +1016,17 @@
    "note_pt": "Depende do carregador pago TL Pro",
    "release": "v1.0.9",
    "mb": 0
+  },
+  {
+   "status": "ours",
+   "console": "PS2",
+   "folder": "dragon_ball_z_infinite_world",
+   "name": "Dragon Ball Z: Infinite World",
+   "repo": "aynthor-recomps/dragon-ball-z-infinite-world",
+   "bottom": "Health, ki and fatigue of both players, and touch options",
+   "note": "Our port, on macOS first; not playable yet",
+   "bottom_pt": "Vida, ki e cansaço dos dois jogadores, e opções por toque",
+   "note_pt": "Nosso port, primeiro no macOS; ainda não dá para jogar"
   }
  ],
  "watchlist": {

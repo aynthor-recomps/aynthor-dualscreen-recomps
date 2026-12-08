@@ -10,6 +10,10 @@
 
 </div>
 
+## 🎯 Goal
+
+Working native recompilations, **on macOS first** (to test on a computer), **then on Android for the two screens of the AYN Thor**. This library collects the ports that already exist; our own are in [aynthor-recomps](https://github.com/aynthor-recomps).
+
 ## 🧭 Where to go
 
 | I want to… | Go to |
@@ -36,7 +40,7 @@ Finished and stable, according to their authors.
 
 ## 🚧 In progress
 
-Native games that are not 100% yet. 🟡 **Almost ready:** made for the Thor, still alpha, beta or an early version. 🔵 **Needs Thor work:** runs on two screens, but was not made for the Thor, or comes in two pieces.
+Native games that are not 100% yet. 🟡 **Almost ready:** made for the Thor, still alpha, beta or an early version. 🔵 **Needs Thor work:** runs on two screens, but was not made for the Thor, or comes in two pieces. 🟣 **Being made by us:** our own port, not playable yet.
 
 {{WIP}}
 
@@ -52,6 +56,7 @@ Native games that are not 100% yet. 🟡 **Almost ready:** made for the Thor, st
 games-recompiled/      🟢 ready games, by console
 games-in-progress/     🚧 games that are not 100% yet, by console
 recomp-guide/          🛠️ how to make new dual-screen ports
+ports/                 🟣 our own ports, each in its own repository (not stored here)
 download.sh            gets the source code of a game
 prepare-build.sh       copies it to a folder where it can be built
 save.sh                saves our changes to a game
