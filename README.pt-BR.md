@@ -14,12 +14,34 @@ As outras páginas estão em inglês.
 
 ## 🎯 Objetivo
 
-Ter recompilações nativas funcionando **primeiro no macOS** (para testar no computador) e **depois no Android, nas duas telas do AYN Thor**. Este acervo reúne os ports que já existem; os nossos ficam em [aynthor-recomps](https://github.com/aynthor-recomps).
+Ter recompilações nativas funcionando **primeiro no macOS** (para testar no computador) e **depois no Android, nas duas telas do AYN Thor**. Este acervo reúne os ports que já existem. Os nossos estão [logo abaixo](#-feitos-por-nós).
+
+## ⭐ Feitos por nós
+
+Nossos próprios ports, em [aynthor-recomps](https://github.com/aynthor-recomps).
+
+<table>
+<tr>
+<td width="140" align="center"><img src="https://raw.githubusercontent.com/aynthor-recomps/dragon-ball-z-infinite-world/main/converter/icons/infinite-world-256.png" width="96"><br><img src="https://raw.githubusercontent.com/aynthor-recomps/dragon-ball-z-infinite-world/main/converter/icons/budokai4-256.png" width="96"></td>
+<td>
+
+### [Dragon Ball Z: Infinite World and Budokai 4](https://github.com/aynthor-recomps/dragon-ball-z-infinite-world)
+
+PlayStation 2 · nativo no **macOS, Windows e Android**, com a tela de baixo do AYN Thor: pausa, hacks, golpes e combos.
+
+Um app, o **DBZ Converter**, monta o jogo a partir da sua própria `.iso`: instala no computador ou gera um `.apk` para o Thor. Também roda o **Budokai 4**, o mod feito por fãs, e reconhece sozinho qual dos dois é. Baseado no [port de PS Vita](https://github.com/arielxflores/DBZ-Infinite-World-Vita) de arielxflores.
+
+[⬇️ **Baixar o conversor**](https://github.com/aynthor-recomps/dragon-ball-z-infinite-world/releases/latest) · [📖 Como usar](https://github.com/aynthor-recomps/dragon-ball-z-infinite-world/blob/main/README.pt-BR.md) · [💻 Código](https://github.com/aynthor-recomps/dragon-ball-z-infinite-world)
+
+</td>
+</tr>
+</table>
 
 ## 🧭 Por onde ir
 
 | Eu quero… | Vá para |
 |:--|:--|
+| ⭐ **Jogar os nossos ports** | [Feitos por nós](#-feitos-por-nós) |
 | 🟢 **Jogar algo pronto** | [games-recompiled](games-recompiled/README.md) |
 | 🚧 **Ver os jogos que ainda não estão 100%** | [games-in-progress](games-in-progress/README.md) |
 | 🛠️ **Criar um jogo novo para o Thor** | [recomp-guide](recomp-guide/README.md) |
