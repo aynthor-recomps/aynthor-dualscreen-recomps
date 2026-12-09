@@ -1,16 +1,16 @@
 [← Home](../../../README.md) · [🚧 Games in progress](../../README.md) · [🛠️ Recomp guide](../../../recomp-guide/README.md)
 
-# Dragon Ball Z: Infinite World
+# Dragon Ball Z: Infinite World and Budokai 4
 
 🟣 **Being made by us** · PlayStation 2
 
-On macOS first, then on Android for the two screens of the AYN Thor. Runs on macOS and on a virtual Thor; not tested on a real one yet.
+For macOS, Windows and the two screens of the AYN Thor. Runs on macOS and on a virtual Thor; not tested on a real one yet. It also plays **Budokai 4**, a fan-made mod.
 
 | | |
 |---|---|
 | How it runs | Static recompilation, based on the PS Vita port |
 | Bottom screen | Pause, cheats, skills and combos |
-| Download | Not yet |
+| Download | [Converter and tutorial](https://github.com/aynthor-recomps/dragon-ball-z-infinite-world#readme): it makes the game from your own disc |
 | Source code | [aynthor-recomps/dragon-ball-z-infinite-world](https://github.com/aynthor-recomps/dragon-ball-z-infinite-world) |
 
 ## Credits
