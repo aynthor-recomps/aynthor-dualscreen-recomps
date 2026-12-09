@@ -12,6 +12,7 @@ Everything needed to turn a game into a native Android app that uses both Thor s
 | **Change a game that is already here** | [Change a game](09-change-a-game.md) |
 | **Add the bottom screen to a game** | [Dual screen](04-dual-screen.md), then copy the [template](dual-screen-template/README.md) |
 | **See how other ports did it** | [Reference code](08-reference-code.md) |
+| **Follow the method of our own ports** | [Our workflow](11-our-workflow.md), [Thor field notes](10-thor-field-notes.md) and [Recompiler pitfalls](12-recompiler-pitfalls.md) |
 
 ## Your first port
 
@@ -52,6 +53,9 @@ flowchart TD
 | 7 | [Licenses](07-licenses.md) | What can we publish? |
 | 8 | [Reference code](08-reference-code.md) | Where is the code of the ports that work? |
 | 9 | [Change a game](09-change-a-game.md) | How do I edit a game from this collection? |
+| 10 | [Thor field notes](10-thor-field-notes.md) | The four models, screen sizes per console, adb, controllers, debugging on the device |
+| 11 | [Our workflow](11-our-workflow.md) | How we make a port, from macOS to the converter and the release |
+| 12 | [Recompiler pitfalls](12-recompiler-pitfalls.md) | Bugs a recompilation adds, and how we found them |
 
 ## Ready-made pieces
 
@@ -63,7 +67,7 @@ flowchart TD
 
 ## Where this comes from
 
-The code and notes of the projects themselves, read on 2026-12-07.
+Pages 10 to 12 come from our own ports, measured on a real Thor ([Dragon Ball Z](https://github.com/aynthor-recomps/dragon-ball-z-infinite-world), 2026-12). The rest comes from other projects' code and notes, read on 2026-12-07.
 
 | Project | What it teaches |
 |:--|:--|

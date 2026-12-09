@@ -19,7 +19,7 @@
 | System | Android 13 (API 33) |
 | Architecture | `arm64-v8a` |
 
-Some models have a different chip and memory. Always write down which one was tested.
+The **Thor Lite** has a Snapdragon 865 (Adreno 650) and 8 GB, about half as fast: every port must run on it. See [the four models](10-thor-field-notes.md#the-four-models). Always write down which one was tested.
 
 ## What this means for a port
 
