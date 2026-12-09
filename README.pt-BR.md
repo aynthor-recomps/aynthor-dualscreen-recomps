@@ -27,6 +27,8 @@ Nossos próprios ports, em [aynthor-recomps](https://github.com/aynthor-recomps)
 
 ### [Dragon Ball Z: Infinite World and Budokai 4](https://github.com/aynthor-recomps/dragon-ball-z-infinite-world)
 
+<img src="https://raw.githubusercontent.com/aynthor-recomps/dragon-ball-z-infinite-world/main/docs/images/hero.jpg" width="100%">
+
 PlayStation 2 · nativo no **macOS, Windows e Android**, com a tela de baixo do AYN Thor: pausa, hacks, golpes e combos.
 
 Um app, o **DBZ Converter**, monta o jogo a partir da sua própria `.iso`: instala no computador ou gera um `.apk` para o Thor. Também roda o **Budokai 4**, o mod feito por fãs, e reconhece sozinho qual dos dois é. Baseado no [port de PS Vita](https://github.com/arielxflores/DBZ-Infinite-World-Vita) de arielxflores.
