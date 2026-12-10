@@ -37,6 +37,22 @@ Um app, o **DBZ Converter**, monta o jogo a partir da sua própria `.iso`: insta
 
 </td>
 </tr>
+<tr>
+<td width="140" align="center"><img src="https://raw.githubusercontent.com/aynthor-recomps/ocarina-3d/main/converter/icons/converter-256.png" width="96"></td>
+<td>
+
+### [The Legend of Zelda: Ocarina of Time 3D](https://github.com/aynthor-recomps/ocarina-3d)
+
+<img src="https://raw.githubusercontent.com/aynthor-recomps/ocarina-3d/main/docs/images/hero.jpg" width="100%">
+
+Nintendo 3DS · nativo no **AYN Thor**, uma tela do 3DS em cada tela dele: 16:9 em cima até 4×, mapa e itens embaixo, Options e Hacks (velocidade do jogo até 3×, START pula uma cena da história). Também roda no **macOS**.
+
+O **Ocarina 3D Converter** monta o jogo a partir da sua própria cópia (versão europeia): no próprio Thor, ou no computador (jogar no Mac, ou gerar um `.apk`). Feito com o [3dsrecomp](https://github.com/nathsou/3dsrecomp) de nathsou.
+
+[⬇️ **Baixar o conversor**](https://github.com/aynthor-recomps/ocarina-3d/releases/latest) · [📖 Como usar](https://github.com/aynthor-recomps/ocarina-3d/blob/main/README.pt-BR.md) · [💻 Código](https://github.com/aynthor-recomps/ocarina-3d)
+
+</td>
+</tr>
 </table>
 
 ## 🧭 Por onde ir
