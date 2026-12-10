@@ -53,6 +53,22 @@ O **Ocarina 3D Converter** monta o jogo a partir da sua própria cópia (versão
 
 </td>
 </tr>
+<tr>
+<td width="140" align="center"><img src="https://raw.githubusercontent.com/aynthor-recomps/pokemon-heartgold/main/docs/images/icon-256.png" width="96"></td>
+<td>
+
+### [Pokémon HeartGold](https://github.com/aynthor-recomps/pokemon-heartgold)
+
+<img src="https://raw.githubusercontent.com/aynthor-recomps/pokemon-heartgold/main/docs/images/hero.jpg" width="100%">
+
+Nintendo DS · nativo no **AYN Thor**, uma tela do DS em cada tela dele: a de cima esticada para 16:9 (ou 4:3), a de toque embaixo na resolução do Thor, Options e Hacks (velocidade do jogo até 4×, falas e cenas da história pulando sozinhas).
+
+Um app pequeno: instale no Thor e escolha o seu próprio `.nds`; ele monta o jogo a partir dele. Feito com o [pokeheartgold-pc](https://github.com/Pokemon-PC/pokeheartgold-pc), a partir da decompilação da [pret](https://github.com/pret/pokeheartgold).
+
+[⬇️ **Baixar o app**](https://github.com/aynthor-recomps/pokemon-heartgold/releases/latest) · [📖 Como usar](https://github.com/aynthor-recomps/pokemon-heartgold/blob/main/README.pt-BR.md) · [💻 Código](https://github.com/aynthor-recomps/pokemon-heartgold)
+
+</td>
+</tr>
 </table>
 
 ## 🧭 Por onde ir
