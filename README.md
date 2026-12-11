@@ -83,6 +83,22 @@ The **LittleBigPlanet Converter** makes the `.apk` from your own copy (European 
 
 </td>
 </tr>
+<tr>
+<td width="140" align="center"><img src="https://raw.githubusercontent.com/aynthor-recomps/tearaway-vita/main/docs/images/icon-256.png" width="96"></td>
+<td>
+
+### [Tearaway](https://github.com/aynthor-recomps/tearaway-vita)
+
+<img src="https://raw.githubusercontent.com/aynthor-recomps/tearaway-vita/main/docs/images/hero.jpg" width="100%">
+
+PlayStation Vita · native on the **AYN Thor**: the top screen filled at twice the Vita's resolution, 30 fps, and the rear touch pad on the bottom screen, as torn paper in the game's own style, with a Shake! button, your photo in the sun and the settings.
+
+The **Tearaway Converter** makes the `.apk` from your own copy (European version), on a Mac. Made with [Nativ](https://github.com/TheLostPantheon/nativ) by TheLostPantheon.
+
+[⬇️ **Download the converter**](https://github.com/aynthor-recomps/tearaway-vita/releases/latest) · [📖 How to use it](https://github.com/aynthor-recomps/tearaway-vita#readme) · [💻 Source code](https://github.com/aynthor-recomps/tearaway-vita)
+
+</td>
+</tr>
 </table>
 
 ## 🧭 Where to go
