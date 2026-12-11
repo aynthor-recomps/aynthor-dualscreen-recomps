@@ -67,6 +67,22 @@ One small app: install it on the Thor and choose your own `.nds`; it sets the ga
 
 </td>
 </tr>
+<tr>
+<td width="140" align="center"><img src="https://raw.githubusercontent.com/aynthor-recomps/littlebigplanet-vita/main/docs/images/icon-256.png" width="96"></td>
+<td>
+
+### [LittleBigPlanet PS Vita](https://github.com/aynthor-recomps/littlebigplanet-vita)
+
+<img src="https://raw.githubusercontent.com/aynthor-recomps/littlebigplanet-vita/main/docs/images/hero.jpg" width="100%">
+
+PlayStation Vita · native on the **AYN Thor**: the top screen filled at twice the Vita's resolution, 30 fps, and the rear touch pad on the bottom screen, in the game's handmade style, with its settings (skip the talking, resolution, sharpness).
+
+The **LittleBigPlanet Converter** makes the `.apk` from your own copy (European version, update 1.22), on a Mac. Made with [Nativ](https://github.com/TheLostPantheon/nativ) by TheLostPantheon.
+
+[⬇️ **Download the converter**](https://github.com/aynthor-recomps/littlebigplanet-vita/releases/latest) · [📖 How to use it](https://github.com/aynthor-recomps/littlebigplanet-vita#readme) · [💻 Source code](https://github.com/aynthor-recomps/littlebigplanet-vita)
+
+</td>
+</tr>
 </table>
 
 ## 🧭 Where to go
