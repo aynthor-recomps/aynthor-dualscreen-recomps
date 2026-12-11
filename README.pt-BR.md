@@ -79,9 +79,9 @@ Um app pequeno: instale no Thor e escolha o seu próprio `.nds`; ele monta o jog
 
 PlayStation Vita · nativo no **AYN Thor**: a tela de cima toda preenchida, no dobro da resolução do Vita, 30 fps, e o painel traseiro na tela de baixo, no estilo artesanal do jogo, com as configurações (pular falas, resolução, nitidez).
 
-O **LittleBigPlanet Converter** monta o `.apk` a partir da sua própria cópia (versão europeia, atualização 1.22), num Mac. Feito com o [Nativ](https://github.com/TheLostPantheon/nativ) de TheLostPantheon.
+Instale o `.apk` e ele faz o jogo a partir da sua própria cópia (versão europeia, atualização 1.22): no próprio Thor, ou mais rápido com um PC Windows ou um Mac. Feito com o [Nativ](https://github.com/TheLostPantheon/nativ) de TheLostPantheon.
 
-[⬇️ **Baixar o conversor**](https://github.com/aynthor-recomps/littlebigplanet-vita/releases/latest) · [📖 Como usar](https://github.com/aynthor-recomps/littlebigplanet-vita/blob/main/README.pt-BR.md) · [💻 Código](https://github.com/aynthor-recomps/littlebigplanet-vita)
+[⬇️ **Baixar**](https://github.com/aynthor-recomps/littlebigplanet-vita/releases/latest) · [📖 Como usar](https://github.com/aynthor-recomps/littlebigplanet-vita/blob/main/README.pt-BR.md) · [💻 Código](https://github.com/aynthor-recomps/littlebigplanet-vita)
 
 </td>
 </tr>
